@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-11-28T18:00:16.602599Z",
+  "generatedAt": "2026-11-29T00:00:17.005669Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -12,8 +12,8 @@
   "archiveStartsAt": "2020-01-01",
   "archiveEndsAt": "2027-11-30",
   "sourceFiles": 95,
-  "completedFixtures": 2574,
-  "liveFixtures": 1,
+  "completedFixtures": 2575,
+  "liveFixtures": 0,
   "scheduledFixtures": 266,
   "completeSeasons": [
     2020,
@@ -3237,9 +3237,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-11-28T18:00:16.602599Z",
-    "windowStart": "2026-11-21T18:00:16.602599Z",
-    "windowEnd": "2026-11-28T18:00:16.602599Z",
+    "generatedAt": "2026-11-29T00:00:17.005669Z",
+    "windowStart": "2026-11-22T00:00:17.005669Z",
+    "windowEnd": "2026-11-29T00:00:17.005669Z",
     "endedStreaks": [
       {
         "playerName": "N. Okafor",
@@ -3379,8 +3379,8 @@
     {
       "clubName": "Aston Villa",
       "clubKey": "87aed6ef21cd6d0d",
-      "completedFixtures": 11,
-      "liveFixtures": 1,
+      "completedFixtures": 12,
+      "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "N. Jackson",
@@ -4274,8 +4274,8 @@
     {
       "clubName": "Ipswich Town",
       "clubKey": "87e337fb055d5c47",
-      "completedFixtures": 11,
-      "liveFixtures": 1,
+      "completedFixtures": 12,
+      "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "Emersonn",
@@ -4284,28 +4284,28 @@
           "rank": 1
         },
         {
+          "playerName": "L. Davis",
+          "playerKey": "55fd039dc1e58f8b",
+          "goals": 3,
+          "rank": 1
+        },
+        {
           "playerName": "J. Clarke",
           "playerKey": "d794a3c954c405cd",
           "goals": 2,
-          "rank": 2
+          "rank": 3
         },
         {
           "playerName": "J. Enciso",
           "playerKey": "64f80bb7ce8ec044",
           "goals": 2,
-          "rank": 2
-        },
-        {
-          "playerName": "L. Davis",
-          "playerKey": "55fd039dc1e58f8b",
-          "goals": 2,
-          "rank": 2
+          "rank": 3
         },
         {
           "playerName": "Z. Flemming",
           "playerKey": "31dbee925cba16ef",
           "goals": 2,
-          "rank": 2
+          "rank": 3
         },
         {
           "playerName": "A. Ouattara",
@@ -110797,7 +110797,7 @@
     {
       "season": 2026,
       "fixtureDate": "2026-11-28T17:30:00Z",
-      "status": "live",
+      "status": "completed",
       "teams": [
         {
           "clubKey": "87e337fb055d5c47",
@@ -110809,7 +110809,7 @@
         }
       ],
       "score": [
-        1,
+        2,
         2
       ],
       "scorers": [
@@ -110835,6 +110835,14 @@
           "goals": 1,
           "goalTimes": [
             18
+          ]
+        },
+        {
+          "playerKey": "55fd039dc1e58f8b",
+          "clubKey": "87e337fb055d5c47",
+          "goals": 1,
+          "goalTimes": [
+            56
           ]
         }
       ]
