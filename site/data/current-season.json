@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-11-29T00:00:17.005669Z",
+  "generatedAt": "2026-11-29T06:00:16.754888Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -3237,9 +3237,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-11-29T00:00:17.005669Z",
-    "windowStart": "2026-11-22T00:00:17.005669Z",
-    "windowEnd": "2026-11-29T00:00:17.005669Z",
+    "generatedAt": "2026-11-29T06:00:16.754888Z",
+    "windowStart": "2026-11-22T06:00:16.754888Z",
+    "windowEnd": "2026-11-29T06:00:16.754888Z",
     "endedStreaks": [
       {
         "playerName": "N. Okafor",
