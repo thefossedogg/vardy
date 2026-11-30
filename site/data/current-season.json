@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-11-29T18:00:16.636287Z",
+  "generatedAt": "2026-11-30T00:00:18.516705Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -12,8 +12,8 @@
   "archiveStartsAt": "2020-01-01",
   "archiveEndsAt": "2027-11-30",
   "sourceFiles": 95,
-  "completedFixtures": 2580,
-  "liveFixtures": 1,
+  "completedFixtures": 2581,
+  "liveFixtures": 0,
   "scheduledFixtures": 260,
   "completeSeasons": [
     2020,
@@ -3761,9 +3761,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-11-29T18:00:16.636287Z",
-    "windowStart": "2026-11-22T18:00:16.636287Z",
-    "windowEnd": "2026-11-29T18:00:16.636287Z",
+    "generatedAt": "2026-11-30T00:00:18.516705Z",
+    "windowStart": "2026-11-23T00:00:18.516705Z",
+    "windowEnd": "2026-11-30T00:00:18.516705Z",
     "endedStreaks": [
       {
         "playerName": "Evanilson",
@@ -3935,8 +3935,8 @@
     {
       "clubName": "Arsenal",
       "clubKey": "0464077581c64f23",
-      "completedFixtures": 11,
-      "liveFixtures": 1,
+      "completedFixtures": 12,
+      "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "K. Havertz",
@@ -3983,6 +3983,12 @@
         {
           "playerName": "Gabriel Magalhães",
           "playerKey": "28727a651bc2d3cf",
+          "goals": 1,
+          "rank": 6
+        },
+        {
+          "playerName": "J. Timber",
+          "playerKey": "abca6160f6c3de10",
           "goals": 1,
           "rank": 6
         },
@@ -5522,8 +5528,8 @@
     {
       "clubName": "Manchester City",
       "clubKey": "697671fe64f74db3",
-      "completedFixtures": 11,
-      "liveFixtures": 1,
+      "completedFixtures": 12,
+      "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "E. Haaland",
@@ -112009,7 +112015,7 @@
     {
       "season": 2026,
       "fixtureDate": "2026-11-29T16:30:00Z",
-      "status": "live",
+      "status": "completed",
       "teams": [
         {
           "clubKey": "0464077581c64f23",
@@ -112021,10 +112027,18 @@
         }
       ],
       "score": [
-        1,
+        2,
         2
       ],
       "scorers": [
+        {
+          "playerKey": "abca6160f6c3de10",
+          "clubKey": "0464077581c64f23",
+          "goals": 1,
+          "goalTimes": [
+            83
+          ]
+        },
         {
           "playerKey": "d5703360020889c1",
           "clubKey": "0464077581c64f23",
