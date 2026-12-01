@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-01T09:00:17.922920Z",
+  "generatedAt": "2026-12-01T19:00:17.782341Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -3761,9 +3761,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-01T09:00:17.922920Z",
-    "windowStart": "2026-11-24T09:00:17.922920Z",
-    "windowEnd": "2026-12-01T09:00:17.922920Z",
+    "generatedAt": "2026-12-01T19:00:17.782341Z",
+    "windowStart": "2026-11-24T19:00:17.782341Z",
+    "windowEnd": "2026-12-01T19:00:17.782341Z",
     "endedStreaks": [
       {
         "playerName": "Evanilson",
