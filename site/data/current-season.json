@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-01T19:00:17.782341Z",
+  "generatedAt": "2026-12-02T07:00:17.324449Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -12,9 +12,9 @@
   "archiveStartsAt": "2020-01-01",
   "archiveEndsAt": "2027-12-31",
   "sourceFiles": 96,
-  "completedFixtures": 2581,
+  "completedFixtures": 2582,
   "liveFixtures": 0,
-  "scheduledFixtures": 260,
+  "scheduledFixtures": 259,
   "completeSeasons": [
     2020,
     2021,
@@ -3761,9 +3761,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-01T19:00:17.782341Z",
-    "windowStart": "2026-11-24T19:00:17.782341Z",
-    "windowEnd": "2026-12-01T19:00:17.782341Z",
+    "generatedAt": "2026-12-02T07:00:17.324449Z",
+    "windowStart": "2026-11-25T07:00:17.324449Z",
+    "windowEnd": "2026-12-02T07:00:17.324449Z",
     "endedStreaks": [
       {
         "playerName": "Evanilson",
@@ -4491,7 +4491,7 @@
     {
       "clubName": "Coventry City",
       "clubKey": "d7386639e488aa64",
-      "completedFixtures": 12,
+      "completedFixtures": 13,
       "liveFixtures": 0,
       "scorers": [
         {
@@ -4499,6 +4499,12 @@
           "playerKey": "a39b3944d37b27af",
           "goals": 3,
           "rank": 1
+        },
+        {
+          "playerName": "B. Thomas-Asante",
+          "playerKey": "950eb3abb948d77d",
+          "goals": 2,
+          "rank": 2
         },
         {
           "playerName": "T. Awoniyi",
@@ -4516,31 +4522,31 @@
           "playerName": "E. Simms",
           "playerKey": "199d7c86be36467f",
           "goals": 1,
-          "rank": 4
+          "rank": 5
         },
         {
           "playerName": "J. Dasilva",
           "playerKey": "144e99af28f1448f",
           "goals": 1,
-          "rank": 4
+          "rank": 5
         },
         {
           "playerName": "S. Cherif",
           "playerKey": "0de4ec64b9a88026",
           "goals": 1,
-          "rank": 4
+          "rank": 5
         },
         {
           "playerName": "S. Mfuni",
           "playerKey": "9e5b3222b894bed7",
           "goals": 1,
-          "rank": 4
+          "rank": 5
         },
         {
           "playerName": "Y. Gboho",
           "playerKey": "0ad103d5f25c4d67",
           "goals": 1,
-          "rank": 4
+          "rank": 5
         }
       ],
       "activeInSeason": [],
@@ -5102,7 +5108,7 @@
     {
       "clubName": "Ipswich Town",
       "clubKey": "87e337fb055d5c47",
-      "completedFixtures": 12,
+      "completedFixtures": 13,
       "liveFixtures": 0,
       "scorers": [
         {
@@ -112034,7 +112040,7 @@
     {
       "season": 2026,
       "fixtureDate": "2026-12-01T20:00:00Z",
-      "status": "scheduled",
+      "status": "completed",
       "teams": [
         {
           "clubKey": "d7386639e488aa64",
@@ -112045,8 +112051,21 @@
           "name": "Ipswich Town"
         }
       ],
-      "score": null,
-      "scorers": []
+      "score": [
+        2,
+        0
+      ],
+      "scorers": [
+        {
+          "playerKey": "950eb3abb948d77d",
+          "clubKey": "d7386639e488aa64",
+          "goals": 2,
+          "goalTimes": [
+            42,
+            88
+          ]
+        }
+      ]
     },
     {
       "season": 2026,
