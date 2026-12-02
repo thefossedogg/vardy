@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-02T20:05:16.009006Z",
+  "generatedAt": "2026-12-02T20:10:15.092294Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -3652,9 +3652,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-02T20:05:16.009006Z",
-    "windowStart": "2026-11-25T20:05:16.009006Z",
-    "windowEnd": "2026-12-02T20:05:16.009006Z",
+    "generatedAt": "2026-12-02T20:10:15.092294Z",
+    "windowStart": "2026-11-25T20:10:15.092294Z",
+    "windowEnd": "2026-12-02T20:10:15.092294Z",
     "endedStreaks": [
       {
         "playerName": "Evanilson",
@@ -5318,16 +5318,16 @@
           "rank": 1
         },
         {
-          "playerName": "N. Angulo",
-          "playerKey": "3248b50e1955e4b0",
-          "goals": 1,
+          "playerName": "W. Isidor",
+          "playerKey": "9d35ef5043acd0ef",
+          "goals": 2,
           "rank": 3
         },
         {
-          "playerName": "W. Isidor",
-          "playerKey": "9d35ef5043acd0ef",
+          "playerName": "N. Angulo",
+          "playerKey": "3248b50e1955e4b0",
           "goals": 1,
-          "rank": 3
+          "rank": 4
         }
       ],
       "activeInSeason": [],
@@ -111578,7 +111578,7 @@
       ],
       "score": [
         1,
-        0
+        1
       ],
       "scorers": [
         {
@@ -111587,6 +111587,14 @@
           "goals": 1,
           "goalTimes": [
             9
+          ]
+        },
+        {
+          "playerKey": "9d35ef5043acd0ef",
+          "clubKey": "bb9f0501ff85f961",
+          "goals": 1,
+          "goalTimes": [
+            33
           ]
         }
       ]
