@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-03T19:00:20.820184Z",
+  "generatedAt": "2026-12-04T07:00:17.202728Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -12,9 +12,9 @@
   "archiveStartsAt": "2020-01-01",
   "archiveEndsAt": "2027-12-31",
   "sourceFiles": 96,
-  "completedFixtures": 2590,
+  "completedFixtures": 2591,
   "liveFixtures": 0,
-  "scheduledFixtures": 251,
+  "scheduledFixtures": 250,
   "completeSeasons": [
     2020,
     2021,
@@ -24,6 +24,114 @@
     2025
   ],
   "activeInSeason": [
+    {
+      "playerName": "Rodrigo Muniz",
+      "playerKey": "0d9f09a1580233ca",
+      "clubKey": "244456e2211c5156",
+      "clubName": "Fulham",
+      "matches": 4,
+      "startDate": "2026-11-07T15:00:00Z",
+      "lastScoringDate": "2026-12-03T20:00:00Z",
+      "startSeason": 2026,
+      "season": 2026,
+      "isActive": true,
+      "games": [
+        {
+          "fixtureDate": "2026-11-07T15:00:00Z",
+          "opponent": {
+            "name": "Newcastle United"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2026-11-21T12:30:00Z",
+          "opponent": {
+            "name": "Manchester City"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2026-11-29T14:05:00Z",
+          "opponent": {
+            "name": "Bournemouth"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2026-12-03T20:00:00Z",
+          "opponent": {
+            "name": "Tottenham Hotspur"
+          },
+          "venue": "away"
+        }
+      ],
+      "nextGame": {
+        "fixtureDate": "2026-12-06T14:00:00Z",
+        "opponent": {
+          "name": "Everton"
+        },
+        "venue": "away"
+      },
+      "targetMatches": 12,
+      "upcomingGames": [
+        {
+          "fixtureDate": "2026-12-06T14:00:00Z",
+          "opponent": {
+            "name": "Everton"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2026-12-12T15:00:00Z",
+          "opponent": {
+            "name": "Brentford"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2026-12-19T15:00:00Z",
+          "opponent": {
+            "name": "Leeds United"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2026-12-26T15:00:00Z",
+          "opponent": {
+            "name": "Brighton & Hove Albion"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2026-12-30T19:30:00Z",
+          "opponent": {
+            "name": "Arsenal"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2027-01-02T15:00:00Z",
+          "opponent": {
+            "name": "Nottingham Forest"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2027-01-06T19:30:00Z",
+          "opponent": {
+            "name": "Tottenham Hotspur"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2027-01-16T15:00:00Z",
+          "opponent": {
+            "name": "Newcastle United"
+          },
+          "venue": "away"
+        }
+      ]
+    },
     {
       "playerName": "H. Barnes",
       "playerKey": "07e9dfaf747fe8cb",
@@ -235,114 +343,6 @@
           "fixtureDate": "2027-01-23T15:00:00Z",
           "opponent": {
             "name": "Ipswich Town"
-          },
-          "venue": "away"
-        }
-      ]
-    },
-    {
-      "playerName": "Rodrigo Muniz",
-      "playerKey": "0d9f09a1580233ca",
-      "clubKey": "244456e2211c5156",
-      "clubName": "Fulham",
-      "matches": 3,
-      "startDate": "2026-11-07T15:00:00Z",
-      "lastScoringDate": "2026-11-29T14:05:00Z",
-      "startSeason": 2026,
-      "season": 2026,
-      "isActive": true,
-      "games": [
-        {
-          "fixtureDate": "2026-11-07T15:00:00Z",
-          "opponent": {
-            "name": "Newcastle United"
-          },
-          "venue": "home"
-        },
-        {
-          "fixtureDate": "2026-11-21T12:30:00Z",
-          "opponent": {
-            "name": "Manchester City"
-          },
-          "venue": "away"
-        },
-        {
-          "fixtureDate": "2026-11-29T14:05:00Z",
-          "opponent": {
-            "name": "Bournemouth"
-          },
-          "venue": "home"
-        }
-      ],
-      "nextGame": {
-        "fixtureDate": "2026-12-03T20:00:00Z",
-        "opponent": {
-          "name": "Tottenham Hotspur"
-        },
-        "venue": "away"
-      },
-      "targetMatches": 12,
-      "upcomingGames": [
-        {
-          "fixtureDate": "2026-12-03T20:00:00Z",
-          "opponent": {
-            "name": "Tottenham Hotspur"
-          },
-          "venue": "away"
-        },
-        {
-          "fixtureDate": "2026-12-06T14:00:00Z",
-          "opponent": {
-            "name": "Everton"
-          },
-          "venue": "away"
-        },
-        {
-          "fixtureDate": "2026-12-12T15:00:00Z",
-          "opponent": {
-            "name": "Brentford"
-          },
-          "venue": "home"
-        },
-        {
-          "fixtureDate": "2026-12-19T15:00:00Z",
-          "opponent": {
-            "name": "Leeds United"
-          },
-          "venue": "away"
-        },
-        {
-          "fixtureDate": "2026-12-26T15:00:00Z",
-          "opponent": {
-            "name": "Brighton & Hove Albion"
-          },
-          "venue": "home"
-        },
-        {
-          "fixtureDate": "2026-12-30T19:30:00Z",
-          "opponent": {
-            "name": "Arsenal"
-          },
-          "venue": "home"
-        },
-        {
-          "fixtureDate": "2027-01-02T15:00:00Z",
-          "opponent": {
-            "name": "Nottingham Forest"
-          },
-          "venue": "away"
-        },
-        {
-          "fixtureDate": "2027-01-06T19:30:00Z",
-          "opponent": {
-            "name": "Tottenham Hotspur"
-          },
-          "venue": "home"
-        },
-        {
-          "fixtureDate": "2027-01-16T15:00:00Z",
-          "opponent": {
-            "name": "Newcastle United"
           },
           "venue": "away"
         }
@@ -3905,9 +3905,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-03T19:00:20.820184Z",
-    "windowStart": "2026-11-26T19:00:20.820184Z",
-    "windowEnd": "2026-12-03T19:00:20.820184Z",
+    "generatedAt": "2026-12-04T07:00:17.202728Z",
+    "windowStart": "2026-11-27T07:00:17.202728Z",
+    "windowEnd": "2026-12-04T07:00:17.202728Z",
     "endedStreaks": [
       {
         "playerName": "Evanilson",
@@ -4894,13 +4894,13 @@
     {
       "clubName": "Fulham",
       "clubKey": "244456e2211c5156",
-      "completedFixtures": 12,
+      "completedFixtures": 13,
       "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "Rodrigo Muniz",
           "playerKey": "0d9f09a1580233ca",
-          "goals": 3,
+          "goals": 4,
           "rank": 1
         },
         {
@@ -4946,9 +4946,9 @@
           "playerKey": "0d9f09a1580233ca",
           "clubKey": "244456e2211c5156",
           "clubName": "Fulham",
-          "matches": 3,
+          "matches": 4,
           "startDate": "2026-11-07T15:00:00Z",
-          "lastScoringDate": "2026-11-29T14:05:00Z",
+          "lastScoringDate": "2026-12-03T20:00:00Z",
           "startSeason": 2026,
           "season": 2026,
           "isActive": true,
@@ -4973,24 +4973,24 @@
                 "name": "Bournemouth"
               },
               "venue": "home"
-            }
-          ],
-          "nextGame": {
-            "fixtureDate": "2026-12-03T20:00:00Z",
-            "opponent": {
-              "name": "Tottenham Hotspur"
             },
-            "venue": "away"
-          },
-          "targetMatches": 12,
-          "upcomingGames": [
             {
               "fixtureDate": "2026-12-03T20:00:00Z",
               "opponent": {
                 "name": "Tottenham Hotspur"
               },
               "venue": "away"
+            }
+          ],
+          "nextGame": {
+            "fixtureDate": "2026-12-06T14:00:00Z",
+            "opponent": {
+              "name": "Everton"
             },
+            "venue": "away"
+          },
+          "targetMatches": 12,
+          "upcomingGames": [
             {
               "fixtureDate": "2026-12-06T14:00:00Z",
               "opponent": {
@@ -6024,7 +6024,7 @@
     {
       "clubName": "Tottenham Hotspur",
       "clubKey": "14f6c7f55a9d91b9",
-      "completedFixtures": 12,
+      "completedFixtures": 13,
       "liveFixtures": 0,
       "scorers": [
         {
@@ -6060,6 +6060,12 @@
         {
           "playerName": "C. Gallagher",
           "playerKey": "c90b03ebcb2170b2",
+          "goals": 1,
+          "rank": 4
+        },
+        {
+          "playerName": "L. Bergvall",
+          "playerKey": "5c9c60fc98b6f91c",
           "goals": 1,
           "rank": 4
         },
@@ -112517,7 +112523,7 @@
     {
       "season": 2026,
       "fixtureDate": "2026-12-03T20:00:00Z",
-      "status": "scheduled",
+      "status": "completed",
       "teams": [
         {
           "clubKey": "14f6c7f55a9d91b9",
@@ -112528,8 +112534,28 @@
           "name": "Fulham"
         }
       ],
-      "score": null,
-      "scorers": []
+      "score": [
+        1,
+        1
+      ],
+      "scorers": [
+        {
+          "playerKey": "0d9f09a1580233ca",
+          "clubKey": "244456e2211c5156",
+          "goals": 1,
+          "goalTimes": [
+            21
+          ]
+        },
+        {
+          "playerKey": "5c9c60fc98b6f91c",
+          "clubKey": "14f6c7f55a9d91b9",
+          "goals": 1,
+          "goalTimes": [
+            60
+          ]
+        }
+      ]
     },
     {
       "season": 2026,
