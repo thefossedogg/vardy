@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-06T06:00:18.247722Z",
+  "generatedAt": "2026-12-06T12:00:19.533092Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -4063,9 +4063,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-06T06:00:18.247722Z",
-    "windowStart": "2026-11-29T06:00:18.247722Z",
-    "windowEnd": "2026-12-06T06:00:18.247722Z",
+    "generatedAt": "2026-12-06T12:00:19.533092Z",
+    "windowStart": "2026-11-29T12:00:19.533092Z",
+    "windowEnd": "2026-12-06T12:00:19.533092Z",
     "endedStreaks": [
       {
         "playerName": "Evanilson",
@@ -4302,40 +4302,6 @@
           "fixtureDate": "2026-12-05T20:00:00Z",
           "opponent": {
             "name": "Brentford"
-          },
-          "venue": "away"
-        }
-      },
-      {
-        "playerName": "F. Wirtz",
-        "playerKey": "721fd4d5902bed09",
-        "clubKey": "8e4a74df4af9d043",
-        "clubName": "Liverpool",
-        "season": 2026,
-        "startSeason": 2026,
-        "startDate": "2026-11-08T14:00:00Z",
-        "lastScoringDate": "2026-11-22T16:30:00Z",
-        "matches": 2,
-        "games": [
-          {
-            "fixtureDate": "2026-11-08T14:00:00Z",
-            "opponent": {
-              "name": "Crystal Palace"
-            },
-            "venue": "away"
-          },
-          {
-            "fixtureDate": "2026-11-22T16:30:00Z",
-            "opponent": {
-              "name": "Manchester United"
-            },
-            "venue": "home"
-          }
-        ],
-        "failedGame": {
-          "fixtureDate": "2026-11-29T12:00:00Z",
-          "opponent": {
-            "name": "Everton"
           },
           "venue": "away"
         }
