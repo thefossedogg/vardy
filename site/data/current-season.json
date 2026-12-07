@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-07T00:00:16.789599Z",
+  "generatedAt": "2026-12-07T06:00:16.393014Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -4033,9 +4033,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-07T00:00:16.789599Z",
-    "windowStart": "2026-11-30T00:00:16.789599Z",
-    "windowEnd": "2026-12-07T00:00:16.789599Z",
+    "generatedAt": "2026-12-07T06:00:16.393014Z",
+    "windowStart": "2026-11-30T06:00:16.393014Z",
+    "windowEnd": "2026-12-07T06:00:16.393014Z",
     "endedStreaks": [
       {
         "playerName": "Rodrigo Muniz",
