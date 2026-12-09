@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-09T19:00:17.002423Z",
+  "generatedAt": "2026-12-09T20:00:18.255753Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -4033,9 +4033,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-09T19:00:17.002423Z",
-    "windowStart": "2026-12-02T19:00:17.002423Z",
-    "windowEnd": "2026-12-09T19:00:17.002423Z",
+    "generatedAt": "2026-12-09T20:00:18.255753Z",
+    "windowStart": "2026-12-02T20:00:18.255753Z",
+    "windowEnd": "2026-12-09T20:00:18.255753Z",
     "endedStreaks": [
       {
         "playerName": "Rodrigo Muniz",
@@ -4168,108 +4168,6 @@
         }
       },
       {
-        "playerName": "D. Calvert-Lewin",
-        "playerKey": "7a1a35a7203d0d34",
-        "clubKey": "5e9487d1f1dedeb7",
-        "clubName": "Leeds United",
-        "season": 2026,
-        "startSeason": 2026,
-        "startDate": "2026-11-21T15:00:00Z",
-        "lastScoringDate": "2026-11-28T15:00:00Z",
-        "matches": 2,
-        "games": [
-          {
-            "fixtureDate": "2026-11-21T15:00:00Z",
-            "opponent": {
-              "name": "Chelsea"
-            },
-            "venue": "away"
-          },
-          {
-            "fixtureDate": "2026-11-28T15:00:00Z",
-            "opponent": {
-              "name": "Coventry City"
-            },
-            "venue": "home"
-          }
-        ],
-        "failedGame": {
-          "fixtureDate": "2026-12-02T19:30:00Z",
-          "opponent": {
-            "name": "Manchester City"
-          },
-          "venue": "away"
-        }
-      },
-      {
-        "playerName": "D. Szoboszlai",
-        "playerKey": "6f6335cf41fb3610",
-        "clubKey": "8e4a74df4af9d043",
-        "clubName": "Liverpool",
-        "season": 2026,
-        "startSeason": 2026,
-        "startDate": "2026-11-22T16:30:00Z",
-        "lastScoringDate": "2026-11-29T12:00:00Z",
-        "matches": 2,
-        "games": [
-          {
-            "fixtureDate": "2026-11-22T16:30:00Z",
-            "opponent": {
-              "name": "Manchester United"
-            },
-            "venue": "home"
-          },
-          {
-            "fixtureDate": "2026-11-29T12:00:00Z",
-            "opponent": {
-              "name": "Everton"
-            },
-            "venue": "away"
-          }
-        ],
-        "failedGame": {
-          "fixtureDate": "2026-12-02T19:30:00Z",
-          "opponent": {
-            "name": "Sunderland"
-          },
-          "venue": "home"
-        }
-      },
-      {
-        "playerName": "E. Emegha",
-        "playerKey": "54688dd21da301f5",
-        "clubKey": "98f3cf6e19df28f0",
-        "clubName": "Chelsea",
-        "season": 2026,
-        "startSeason": 2026,
-        "startDate": "2026-11-21T15:00:00Z",
-        "lastScoringDate": "2026-11-27T20:00:00Z",
-        "matches": 2,
-        "games": [
-          {
-            "fixtureDate": "2026-11-21T15:00:00Z",
-            "opponent": {
-              "name": "Leeds United"
-            },
-            "venue": "home"
-          },
-          {
-            "fixtureDate": "2026-11-27T20:00:00Z",
-            "opponent": {
-              "name": "Nottingham Forest"
-            },
-            "venue": "away"
-          }
-        ],
-        "failedGame": {
-          "fixtureDate": "2026-12-02T19:30:00Z",
-          "opponent": {
-            "name": "Crystal Palace"
-          },
-          "venue": "home"
-        }
-      },
-      {
         "playerName": "E. Fernández",
         "playerKey": "1565973e5df0b043",
         "clubKey": "697671fe64f74db3",
@@ -4335,40 +4233,6 @@
             "name": "Brighton & Hove Albion"
           },
           "venue": "home"
-        }
-      },
-      {
-        "playerName": "J. Strand Larsen",
-        "playerKey": "9583e779483e4af1",
-        "clubKey": "41a32b0ccb25fb05",
-        "clubName": "Crystal Palace",
-        "season": 2026,
-        "startSeason": 2026,
-        "startDate": "2026-11-21T15:00:00Z",
-        "lastScoringDate": "2026-11-29T14:05:00Z",
-        "matches": 2,
-        "games": [
-          {
-            "fixtureDate": "2026-11-21T15:00:00Z",
-            "opponent": {
-              "name": "Coventry City"
-            },
-            "venue": "away"
-          },
-          {
-            "fixtureDate": "2026-11-29T14:05:00Z",
-            "opponent": {
-              "name": "Hull City"
-            },
-            "venue": "home"
-          }
-        ],
-        "failedGame": {
-          "fixtureDate": "2026-12-02T19:30:00Z",
-          "opponent": {
-            "name": "Chelsea"
-          },
-          "venue": "away"
         }
       },
       {
