@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-09T20:00:18.255753Z",
+  "generatedAt": "2026-12-10T07:00:17.206067Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -4033,9 +4033,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-09T20:00:18.255753Z",
-    "windowStart": "2026-12-02T20:00:18.255753Z",
-    "windowEnd": "2026-12-09T20:00:18.255753Z",
+    "generatedAt": "2026-12-10T07:00:17.206067Z",
+    "windowStart": "2026-12-03T07:00:17.206067Z",
+    "windowEnd": "2026-12-10T07:00:17.206067Z",
     "endedStreaks": [
       {
         "playerName": "Rodrigo Muniz",
@@ -4199,40 +4199,6 @@
             "name": "Brentford"
           },
           "venue": "away"
-        }
-      },
-      {
-        "playerName": "J. Kluivert",
-        "playerKey": "22d53189f43fd9f6",
-        "clubKey": "84472110f075fb38",
-        "clubName": "Bournemouth",
-        "season": 2026,
-        "startSeason": 2026,
-        "startDate": "2026-11-21T15:00:00Z",
-        "lastScoringDate": "2026-11-29T14:05:00Z",
-        "matches": 2,
-        "games": [
-          {
-            "fixtureDate": "2026-11-21T15:00:00Z",
-            "opponent": {
-              "name": "Nottingham Forest"
-            },
-            "venue": "home"
-          },
-          {
-            "fixtureDate": "2026-11-29T14:05:00Z",
-            "opponent": {
-              "name": "Fulham"
-            },
-            "venue": "away"
-          }
-        ],
-        "failedGame": {
-          "fixtureDate": "2026-12-02T20:15:00Z",
-          "opponent": {
-            "name": "Brighton & Hove Albion"
-          },
-          "venue": "home"
         }
       },
       {
