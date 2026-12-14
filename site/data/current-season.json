@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-13T18:00:18.455067Z",
+  "generatedAt": "2026-12-14T00:00:17.090141Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -12,9 +12,9 @@
   "archiveStartsAt": "2020-01-01",
   "archiveEndsAt": "2027-12-31",
   "sourceFiles": 96,
-  "completedFixtures": 2608,
-  "liveFixtures": 1,
-  "scheduledFixtures": 232,
+  "completedFixtures": 2610,
+  "liveFixtures": 0,
+  "scheduledFixtures": 231,
   "completeSeasons": [
     2020,
     2021,
@@ -137,9 +137,9 @@
       "playerKey": "c82682b484e8d93d",
       "clubKey": "41a32b0ccb25fb05",
       "clubName": "Crystal Palace",
-      "matches": 2,
+      "matches": 3,
       "startDate": "2026-12-02T19:30:00Z",
-      "lastScoringDate": "2026-12-05T15:00:00Z",
+      "lastScoringDate": "2026-12-13T19:00:00Z",
       "startSeason": 2026,
       "season": 2026,
       "isActive": true,
@@ -157,24 +157,24 @@
             "name": "Aston Villa"
           },
           "venue": "away"
-        }
-      ],
-      "nextGame": {
-        "fixtureDate": "2026-12-13T19:00:00Z",
-        "opponent": {
-          "name": "Manchester United"
         },
-        "venue": "home"
-      },
-      "targetMatches": 12,
-      "upcomingGames": [
         {
           "fixtureDate": "2026-12-13T19:00:00Z",
           "opponent": {
             "name": "Manchester United"
           },
           "venue": "home"
+        }
+      ],
+      "nextGame": {
+        "fixtureDate": "2026-12-20T14:00:00Z",
+        "opponent": {
+          "name": "Sunderland"
         },
+        "venue": "away"
+      },
+      "targetMatches": 12,
+      "upcomingGames": [
         {
           "fixtureDate": "2026-12-20T14:00:00Z",
           "opponent": {
@@ -235,6 +235,114 @@
           "fixtureDate": "2027-02-06T15:00:00Z",
           "opponent": {
             "name": "Coventry City"
+          },
+          "venue": "home"
+        }
+      ]
+    },
+    {
+      "playerName": "Alysson",
+      "playerKey": "1ce22371385c6168",
+      "clubKey": "87aed6ef21cd6d0d",
+      "clubName": "Aston Villa",
+      "matches": 2,
+      "startDate": "2026-12-05T15:00:00Z",
+      "lastScoringDate": "2026-12-13T16:30:00Z",
+      "startSeason": 2026,
+      "season": 2026,
+      "isActive": true,
+      "games": [
+        {
+          "fixtureDate": "2026-12-05T15:00:00Z",
+          "opponent": {
+            "name": "Crystal Palace"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2026-12-13T16:30:00Z",
+          "opponent": {
+            "name": "Coventry City"
+          },
+          "venue": "away"
+        }
+      ],
+      "nextGame": {
+        "fixtureDate": "2026-12-21T20:00:00Z",
+        "opponent": {
+          "name": "Chelsea"
+        },
+        "venue": "away"
+      },
+      "targetMatches": 12,
+      "upcomingGames": [
+        {
+          "fixtureDate": "2026-12-21T20:00:00Z",
+          "opponent": {
+            "name": "Chelsea"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2026-12-26T12:30:00Z",
+          "opponent": {
+            "name": "Leeds United"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2026-12-30T20:15:00Z",
+          "opponent": {
+            "name": "Liverpool"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2027-01-02T17:30:00Z",
+          "opponent": {
+            "name": "Bournemouth"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2027-01-05T19:30:00Z",
+          "opponent": {
+            "name": "Everton"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2027-01-16T17:30:00Z",
+          "opponent": {
+            "name": "Manchester United"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2027-01-23T15:00:00Z",
+          "opponent": {
+            "name": "Fulham"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2027-01-30T15:00:00Z",
+          "opponent": {
+            "name": "Ipswich Town"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2027-02-06T15:00:00Z",
+          "opponent": {
+            "name": "Sunderland"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2027-02-10T20:00:00Z",
+          "opponent": {
+            "name": "Bournemouth"
           },
           "venue": "home"
         }
@@ -3961,10 +4069,44 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-13T18:00:18.455067Z",
-    "windowStart": "2026-12-06T18:00:18.455067Z",
-    "windowEnd": "2026-12-13T18:00:18.455067Z",
+    "generatedAt": "2026-12-14T00:00:17.090141Z",
+    "windowStart": "2026-12-07T00:00:17.090141Z",
+    "windowEnd": "2026-12-14T00:00:17.090141Z",
     "endedStreaks": [
+      {
+        "playerName": "B. Madjo",
+        "playerKey": "3a90ad5eecdc5c13",
+        "clubKey": "87aed6ef21cd6d0d",
+        "clubName": "Aston Villa",
+        "season": 2026,
+        "startSeason": 2026,
+        "startDate": "2026-12-02T20:15:00Z",
+        "lastScoringDate": "2026-12-05T15:00:00Z",
+        "matches": 2,
+        "games": [
+          {
+            "fixtureDate": "2026-12-02T20:15:00Z",
+            "opponent": {
+              "name": "Everton"
+            },
+            "venue": "home"
+          },
+          {
+            "fixtureDate": "2026-12-05T15:00:00Z",
+            "opponent": {
+              "name": "Crystal Palace"
+            },
+            "venue": "home"
+          }
+        ],
+        "failedGame": {
+          "fixtureDate": "2026-12-13T16:30:00Z",
+          "opponent": {
+            "name": "Coventry City"
+          },
+          "venue": "away"
+        }
+      },
       {
         "playerName": "Estêvão",
         "playerKey": "fe925a58475602d9",
@@ -4075,19 +4217,19 @@
     {
       "clubName": "Aston Villa",
       "clubKey": "87aed6ef21cd6d0d",
-      "completedFixtures": 14,
-      "liveFixtures": 1,
+      "completedFixtures": 15,
+      "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "N. Jackson",
           "playerKey": "891d0c0027737bfb",
-          "goals": 8,
+          "goals": 9,
           "rank": 1
         },
         {
           "playerName": "Alysson",
           "playerKey": "1ce22371385c6168",
-          "goals": 4,
+          "goals": 6,
           "rank": 2
         },
         {
@@ -4133,7 +4275,116 @@
           "rank": 7
         }
       ],
-      "activeInSeason": [],
+      "activeInSeason": [
+        {
+          "playerName": "Alysson",
+          "playerKey": "1ce22371385c6168",
+          "clubKey": "87aed6ef21cd6d0d",
+          "clubName": "Aston Villa",
+          "matches": 2,
+          "startDate": "2026-12-05T15:00:00Z",
+          "lastScoringDate": "2026-12-13T16:30:00Z",
+          "startSeason": 2026,
+          "season": 2026,
+          "isActive": true,
+          "games": [
+            {
+              "fixtureDate": "2026-12-05T15:00:00Z",
+              "opponent": {
+                "name": "Crystal Palace"
+              },
+              "venue": "home"
+            },
+            {
+              "fixtureDate": "2026-12-13T16:30:00Z",
+              "opponent": {
+                "name": "Coventry City"
+              },
+              "venue": "away"
+            }
+          ],
+          "nextGame": {
+            "fixtureDate": "2026-12-21T20:00:00Z",
+            "opponent": {
+              "name": "Chelsea"
+            },
+            "venue": "away"
+          },
+          "targetMatches": 12,
+          "upcomingGames": [
+            {
+              "fixtureDate": "2026-12-21T20:00:00Z",
+              "opponent": {
+                "name": "Chelsea"
+              },
+              "venue": "away"
+            },
+            {
+              "fixtureDate": "2026-12-26T12:30:00Z",
+              "opponent": {
+                "name": "Leeds United"
+              },
+              "venue": "home"
+            },
+            {
+              "fixtureDate": "2026-12-30T20:15:00Z",
+              "opponent": {
+                "name": "Liverpool"
+              },
+              "venue": "home"
+            },
+            {
+              "fixtureDate": "2027-01-02T17:30:00Z",
+              "opponent": {
+                "name": "Bournemouth"
+              },
+              "venue": "away"
+            },
+            {
+              "fixtureDate": "2027-01-05T19:30:00Z",
+              "opponent": {
+                "name": "Everton"
+              },
+              "venue": "away"
+            },
+            {
+              "fixtureDate": "2027-01-16T17:30:00Z",
+              "opponent": {
+                "name": "Manchester United"
+              },
+              "venue": "home"
+            },
+            {
+              "fixtureDate": "2027-01-23T15:00:00Z",
+              "opponent": {
+                "name": "Fulham"
+              },
+              "venue": "away"
+            },
+            {
+              "fixtureDate": "2027-01-30T15:00:00Z",
+              "opponent": {
+                "name": "Ipswich Town"
+              },
+              "venue": "home"
+            },
+            {
+              "fixtureDate": "2027-02-06T15:00:00Z",
+              "opponent": {
+                "name": "Sunderland"
+              },
+              "venue": "away"
+            },
+            {
+              "fixtureDate": "2027-02-10T20:00:00Z",
+              "opponent": {
+                "name": "Bournemouth"
+              },
+              "venue": "home"
+            }
+          ]
+        }
+      ],
       "slug": "aston-villa"
     },
     {
@@ -4413,8 +4664,8 @@
     {
       "clubName": "Coventry City",
       "clubKey": "d7386639e488aa64",
-      "completedFixtures": 14,
-      "liveFixtures": 1,
+      "completedFixtures": 15,
+      "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "J. Rudoni",
@@ -4477,26 +4728,26 @@
     {
       "clubName": "Crystal Palace",
       "clubKey": "41a32b0ccb25fb05",
-      "completedFixtures": 14,
+      "completedFixtures": 15,
       "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "J. Mateta",
           "playerKey": "c82682b484e8d93d",
-          "goals": 3,
+          "goals": 5,
           "rank": 1
         },
         {
           "playerName": "J. Strand Larsen",
           "playerKey": "9583e779483e4af1",
           "goals": 3,
-          "rank": 1
+          "rank": 2
         },
         {
           "playerName": "Yéremy Pino",
           "playerKey": "10c64d90fd5683ae",
           "goals": 3,
-          "rank": 1
+          "rank": 2
         },
         {
           "playerName": "T. Mitchell",
@@ -4547,9 +4798,9 @@
           "playerKey": "c82682b484e8d93d",
           "clubKey": "41a32b0ccb25fb05",
           "clubName": "Crystal Palace",
-          "matches": 2,
+          "matches": 3,
           "startDate": "2026-12-02T19:30:00Z",
-          "lastScoringDate": "2026-12-05T15:00:00Z",
+          "lastScoringDate": "2026-12-13T19:00:00Z",
           "startSeason": 2026,
           "season": 2026,
           "isActive": true,
@@ -4567,24 +4818,24 @@
                 "name": "Aston Villa"
               },
               "venue": "away"
-            }
-          ],
-          "nextGame": {
-            "fixtureDate": "2026-12-13T19:00:00Z",
-            "opponent": {
-              "name": "Manchester United"
             },
-            "venue": "home"
-          },
-          "targetMatches": 12,
-          "upcomingGames": [
             {
               "fixtureDate": "2026-12-13T19:00:00Z",
               "opponent": {
                 "name": "Manchester United"
               },
               "venue": "home"
+            }
+          ],
+          "nextGame": {
+            "fixtureDate": "2026-12-20T14:00:00Z",
+            "opponent": {
+              "name": "Sunderland"
             },
+            "venue": "away"
+          },
+          "targetMatches": 12,
+          "upcomingGames": [
             {
               "fixtureDate": "2026-12-20T14:00:00Z",
               "opponent": {
@@ -5207,20 +5458,20 @@
     {
       "clubName": "Manchester United",
       "clubKey": "c711c6955bb33643",
-      "completedFixtures": 14,
+      "completedFixtures": 15,
       "liveFixtures": 0,
       "scorers": [
+        {
+          "playerName": "B. Mbeumo",
+          "playerKey": "582f14f7a100d85d",
+          "goals": 5,
+          "rank": 1
+        },
         {
           "playerName": "Bruno Fernandes",
           "playerKey": "a3cfa5b618317cf3",
           "goals": 5,
           "rank": 1
-        },
-        {
-          "playerName": "B. Mbeumo",
-          "playerKey": "582f14f7a100d85d",
-          "goals": 4,
-          "rank": 2
         },
         {
           "playerName": "Matheus Cunha",
@@ -112691,7 +112942,7 @@
     {
       "season": 2026,
       "fixtureDate": "2026-12-13T16:30:00Z",
-      "status": "live",
+      "status": "completed",
       "teams": [
         {
           "clubKey": "d7386639e488aa64",
@@ -112704,9 +112955,18 @@
       ],
       "score": [
         0,
-        3
+        6
       ],
       "scorers": [
+        {
+          "playerKey": "1ce22371385c6168",
+          "clubKey": "87aed6ef21cd6d0d",
+          "goals": 2,
+          "goalTimes": [
+            78,
+            80
+          ]
+        },
         {
           "playerKey": "7a03d2a384a44844",
           "clubKey": "87aed6ef21cd6d0d",
@@ -112718,10 +112978,11 @@
         {
           "playerKey": "891d0c0027737bfb",
           "clubKey": "87aed6ef21cd6d0d",
-          "goals": 2,
+          "goals": 3,
           "goalTimes": [
             13,
-            49
+            49,
+            89
           ]
         }
       ]
@@ -112729,7 +112990,7 @@
     {
       "season": 2026,
       "fixtureDate": "2026-12-13T19:00:00Z",
-      "status": "scheduled",
+      "status": "completed",
       "teams": [
         {
           "clubKey": "41a32b0ccb25fb05",
@@ -112740,8 +113001,29 @@
           "name": "Manchester United"
         }
       ],
-      "score": null,
-      "scorers": []
+      "score": [
+        2,
+        1
+      ],
+      "scorers": [
+        {
+          "playerKey": "c82682b484e8d93d",
+          "clubKey": "41a32b0ccb25fb05",
+          "goals": 2,
+          "goalTimes": [
+            35,
+            59
+          ]
+        },
+        {
+          "playerKey": "582f14f7a100d85d",
+          "clubKey": "c711c6955bb33643",
+          "goals": 1,
+          "goalTimes": [
+            81
+          ]
+        }
+      ]
     },
     {
       "season": 2026,
