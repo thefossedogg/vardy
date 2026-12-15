@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-14T18:00:16.910172Z",
+  "generatedAt": "2026-12-15T07:00:17.251014Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -12,9 +12,9 @@
   "archiveStartsAt": "2020-01-01",
   "archiveEndsAt": "2027-12-31",
   "sourceFiles": 96,
-  "completedFixtures": 2610,
+  "completedFixtures": 2611,
   "liveFixtures": 0,
-  "scheduledFixtures": 231,
+  "scheduledFixtures": 230,
   "completeSeasons": [
     2020,
     2021,
@@ -4069,9 +4069,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-14T18:00:16.910172Z",
-    "windowStart": "2026-12-07T18:00:16.910172Z",
-    "windowEnd": "2026-12-14T18:00:16.910172Z",
+    "generatedAt": "2026-12-15T07:00:17.251014Z",
+    "windowStart": "2026-12-08T07:00:17.251014Z",
+    "windowEnd": "2026-12-15T07:00:17.251014Z",
     "endedStreaks": [
       {
         "playerName": "B. Madjo",
@@ -5023,13 +5023,13 @@
     {
       "clubName": "Hull City",
       "clubKey": "44174d40933a23bd",
-      "completedFixtures": 14,
+      "completedFixtures": 15,
       "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "O. McBurnie",
           "playerKey": "21e2f4bc74578d5a",
-          "goals": 6,
+          "goals": 7,
           "rank": 1
         },
         {
@@ -5696,7 +5696,7 @@
     {
       "clubName": "Tottenham Hotspur",
       "clubKey": "14f6c7f55a9d91b9",
-      "completedFixtures": 14,
+      "completedFixtures": 15,
       "liveFixtures": 0,
       "scorers": [
         {
@@ -113028,7 +113028,7 @@
     {
       "season": 2026,
       "fixtureDate": "2026-12-14T20:00:00Z",
-      "status": "scheduled",
+      "status": "completed",
       "teams": [
         {
           "clubKey": "44174d40933a23bd",
@@ -113039,8 +113039,20 @@
           "name": "Tottenham Hotspur"
         }
       ],
-      "score": null,
-      "scorers": []
+      "score": [
+        2,
+        0
+      ],
+      "scorers": [
+        {
+          "playerKey": "21e2f4bc74578d5a",
+          "clubKey": "44174d40933a23bd",
+          "goals": 1,
+          "goalTimes": [
+            21
+          ]
+        }
+      ]
     },
     {
       "season": 2026,
