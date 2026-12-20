@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-20T00:00:17.454396Z",
+  "generatedAt": "2026-12-20T06:00:16.623627Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -4177,9 +4177,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-20T00:00:17.454396Z",
-    "windowStart": "2026-12-13T00:00:17.454396Z",
-    "windowEnd": "2026-12-20T00:00:17.454396Z",
+    "generatedAt": "2026-12-20T06:00:16.623627Z",
+    "windowStart": "2026-12-13T06:00:16.623627Z",
+    "windowEnd": "2026-12-20T06:00:16.623627Z",
     "endedStreaks": [
       {
         "playerName": "B. Madjo",
