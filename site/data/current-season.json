@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-19T18:00:17.815485Z",
+  "generatedAt": "2026-12-20T00:00:17.454396Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -12,8 +12,8 @@
   "archiveStartsAt": "2020-01-01",
   "archiveEndsAt": "2027-12-31",
   "sourceFiles": 96,
-  "completedFixtures": 2615,
-  "liveFixtures": 1,
+  "completedFixtures": 2616,
+  "liveFixtures": 0,
   "scheduledFixtures": 225,
   "completeSeasons": [
     2020,
@@ -4177,9 +4177,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-19T18:00:17.815485Z",
-    "windowStart": "2026-12-12T18:00:17.815485Z",
-    "windowEnd": "2026-12-19T18:00:17.815485Z",
+    "generatedAt": "2026-12-20T00:00:17.454396Z",
+    "windowStart": "2026-12-13T00:00:17.454396Z",
+    "windowEnd": "2026-12-20T00:00:17.454396Z",
     "endedStreaks": [
       {
         "playerName": "B. Madjo",
@@ -5313,14 +5313,20 @@
     {
       "clubName": "Liverpool",
       "clubKey": "8e4a74df4af9d043",
-      "completedFixtures": 15,
-      "liveFixtures": 1,
+      "completedFixtures": 16,
+      "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "A. Isak",
           "playerKey": "e31e3c9889253d24",
           "goals": 7,
           "rank": 1
+        },
+        {
+          "playerName": "C. Gakpo",
+          "playerKey": "d93e695e3917e71e",
+          "goals": 3,
+          "rank": 2
         },
         {
           "playerName": "D. Szoboszlai",
@@ -5344,25 +5350,19 @@
           "playerName": "A. Mac Allister",
           "playerKey": "ccf400eb9e22516b",
           "goals": 1,
-          "rank": 5
+          "rank": 6
         },
         {
           "playerName": "B. Barcola",
           "playerKey": "0366d6cdc50955dd",
           "goals": 1,
-          "rank": 5
-        },
-        {
-          "playerName": "C. Gakpo",
-          "playerKey": "d93e695e3917e71e",
-          "goals": 1,
-          "rank": 5
+          "rank": 6
         },
         {
           "playerName": "R. Ngumoha",
           "playerKey": "8873d73745b93eed",
           "goals": 1,
-          "rank": 5
+          "rank": 6
         }
       ],
       "activeInSeason": [],
@@ -5903,13 +5903,13 @@
     {
       "clubName": "Tottenham Hotspur",
       "clubKey": "14f6c7f55a9d91b9",
-      "completedFixtures": 15,
-      "liveFixtures": 1,
+      "completedFixtures": 16,
+      "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "J. Maddison",
           "playerKey": "aafbe88f4614461a",
-          "goals": 3,
+          "goals": 4,
           "rank": 1
         },
         {
@@ -113431,7 +113431,7 @@
     {
       "season": 2026,
       "fixtureDate": "2026-12-19T17:30:00Z",
-      "status": "live",
+      "status": "completed",
       "teams": [
         {
           "clubKey": "8e4a74df4af9d043",
@@ -113443,10 +113443,28 @@
         }
       ],
       "score": [
-        0,
-        0
+        2,
+        1
       ],
-      "scorers": []
+      "scorers": [
+        {
+          "playerKey": "d93e695e3917e71e",
+          "clubKey": "8e4a74df4af9d043",
+          "goals": 2,
+          "goalTimes": [
+            37,
+            83
+          ]
+        },
+        {
+          "playerKey": "aafbe88f4614461a",
+          "clubKey": "14f6c7f55a9d91b9",
+          "goals": 1,
+          "goalTimes": [
+            55
+          ]
+        }
+      ]
     },
     {
       "season": 2026,
