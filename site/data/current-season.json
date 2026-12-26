@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-25T19:00:18.052247Z",
+  "generatedAt": "2026-12-26T00:00:18.872182Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -4587,9 +4587,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-25T19:00:18.052247Z",
-    "windowStart": "2026-12-18T19:00:18.052247Z",
-    "windowEnd": "2026-12-25T19:00:18.052247Z",
+    "generatedAt": "2026-12-26T00:00:18.872182Z",
+    "windowStart": "2026-12-19T00:00:18.872182Z",
+    "windowEnd": "2026-12-26T00:00:18.872182Z",
     "endedStreaks": [
       {
         "playerName": "J. Mateta",
