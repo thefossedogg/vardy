@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-27T06:00:16.929700Z",
+  "generatedAt": "2026-12-27T12:00:19.053129Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -4564,9 +4564,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-27T06:00:16.929700Z",
-    "windowStart": "2026-12-20T06:00:16.929700Z",
-    "windowEnd": "2026-12-27T06:00:16.929700Z",
+    "generatedAt": "2026-12-27T12:00:19.053129Z",
+    "windowStart": "2026-12-20T12:00:19.053129Z",
+    "windowEnd": "2026-12-27T12:00:19.053129Z",
     "endedStreaks": [
       {
         "playerName": "Alysson",
