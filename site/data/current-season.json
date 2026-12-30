@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-12-30T19:00:17.969724Z",
+  "generatedAt": "2026-12-30T20:00:15.516737Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -4456,9 +4456,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2026-12-30T19:00:17.969724Z",
-    "windowStart": "2026-12-23T19:00:17.969724Z",
-    "windowEnd": "2026-12-30T19:00:17.969724Z",
+    "generatedAt": "2026-12-30T20:00:15.516737Z",
+    "windowStart": "2026-12-23T20:00:15.516737Z",
+    "windowEnd": "2026-12-30T20:00:15.516737Z",
     "endedStreaks": [
       {
         "playerName": "E. Haaland",
