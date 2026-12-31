@@ -271,10 +271,7 @@ function renderConsistency(season) {
   );
   consistencyChart.querySelector("title").textContent =
     `Goals versus scoring matches, ${season.seasonLabel}`;
-  consistencyChart.querySelector("desc").textContent =
-    `Players with at least ${minimumConsistencyGoals} goals. Horizontal axis: completed ` +
-    `matches scored in. Vertical axis: total season goals. Select a point; exact data ` +
-    `and player links are in the table below.`;
+  consistencyChart.querySelector("desc").textContent = "";
   consistencyChart.setAttribute("aria-label",
     `Goals versus scoring matches, ${season.seasonLabel}`);
   consistencyTableBody.replaceChildren();

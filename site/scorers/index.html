@@ -35,7 +35,6 @@
           <select id="scorer-season" disabled></select>
           <span id="scorer-season-status" class="season-status"></span>
         </div>
-        <p class="scorer-chart-note">Same scale across every season · bar segments show each club's share</p>
         <p id="scorers-status" role="status" aria-live="polite">Loading scorer data…</p>
         <ol id="scorer-list" class="scorer-list" aria-label="Top scorers by goals"></ol>
         <section class="consistency-section" aria-labelledby="consistency-title">
@@ -49,13 +48,6 @@
               <select id="consistency-season" disabled></select>
             </div>
           </div>
-          <p class="consistency-method">
-            Each point compares a player's season goal total with the number of
-            completed league fixtures in which they scored. A brace still counts
-            as one scoring match; this is not adjusted for appearances. Players
-            with at least 3 goals are shown, combining clubs under the same player
-            identity after a transfer.
-          </p>
           <p id="consistency-status" role="status" aria-live="polite">
             Loading consistency data…
           </p>
@@ -68,11 +60,6 @@
                 below gives exact values and player links.
               </desc>
             </svg>
-            <figcaption>
-              Point labels are omitted to avoid collisions. Players with identical
-              values share a selectable cluster; choose a name to open player
-              details. See the table for exact values.
-            </figcaption>
           </figure>
           <div id="consistency-selection" class="consistency-selection"
             role="region" aria-label="Selected player season" aria-live="polite">

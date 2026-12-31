@@ -414,10 +414,7 @@ function renderWeeklyMovers(data) {
   const windowLabel = document.querySelector("#weekly-movers-window");
   const coverage = document.querySelector("#weekly-movers-coverage");
   const result = buildWeeklyMovers(data);
-  coverage.textContent =
-    `Coverage: credited goals in completed fixtures present in these exports only; ` +
-    `the archive begins ${formatDate(data.archiveStartsAt)}. Missing exports or fixtures ` +
-    "are not treated as no-goal results and may hide changes.";
+  coverage.textContent = "";
   if (result.asOf === null) {
     windowLabel.textContent = "Comparison window unavailable: this export has no valid as-of timestamp.";
     list.replaceChildren();
@@ -431,10 +428,7 @@ function renderWeeklyMovers(data) {
     day: "numeric", month: "short", year: "numeric", hour: "2-digit",
     minute: "2-digit", timeZone: "UTC",
   }).format(new Date(value))} UTC`;
-  windowLabel.textContent =
-    `As of export generated at ${timestamp(result.asOf)} · Rolling seven days (inclusive): ` +
-    `${timestamp(result.windowStart)} to ${timestamp(result.asOf)}. ` +
-    "Priority: record overtaken, new scoring leader, milestone, streak extended.";
+  windowLabel.textContent = "";
   list.replaceChildren();
   if (result.events.length === 0) {
     const empty = document.createElement("li");
