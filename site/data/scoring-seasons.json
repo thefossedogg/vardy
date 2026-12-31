@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2026-10-31T07:36:31.832404Z",
+  "generatedAt": "2026-12-31T22:19:13.554307Z",
   "clubColors": {
     "Arsenal": "#EF0107",
     "Aston Villa": "#670E36",
@@ -41,6 +41,28 @@
       "status": "in_progress",
       "scorers": [
         {
+          "playerKey": "7b30ac58b2281d56",
+          "playerName": "A. Adli",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Bournemouth",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "9a5eaad672bf287b",
+          "playerName": "A. Disasi",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Crystal Palace",
+              "goals": 1
+            }
+          ]
+        },
+        {
           "playerKey": "a064fc0da1dbfe26",
           "playerName": "A. Elanga",
           "goals": 2,
@@ -52,13 +74,24 @@
           ]
         },
         {
+          "playerKey": "8183386fe4efefa2",
+          "playerName": "A. Gray",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
+        },
+        {
           "playerKey": "bf83421831391d3c",
           "playerName": "A. Isak",
-          "goals": 6,
+          "goals": 7,
           "clubs": [
             {
               "clubName": "Liverpool",
-              "goals": 6
+              "goals": 7
             }
           ]
         },
@@ -81,6 +114,17 @@
             {
               "clubName": "Crystal Palace",
               "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "5feef32fb103e9e4",
+          "playerName": "A. Mac Allister",
+          "goals": 3,
+          "clubs": [
+            {
+              "clubName": "Liverpool",
+              "goals": 3
             }
           ]
         },
@@ -131,6 +175,50 @@
         {
           "playerKey": "c79be014d46ed881",
           "playerName": "A. Stach",
+          "goals": 3,
+          "clubs": [
+            {
+              "clubName": "Leeds United",
+              "goals": 3
+            }
+          ]
+        },
+        {
+          "playerKey": "c277d2326058d83c",
+          "playerName": "A. Wharton",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Crystal Palace",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "8b47f8959b8c706e",
+          "playerName": "Alysson",
+          "goals": 8,
+          "clubs": [
+            {
+              "clubName": "Aston Villa",
+              "goals": 8
+            }
+          ]
+        },
+        {
+          "playerKey": "03b8b5caa26fbdc0",
+          "playerName": "António Silva",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Bournemouth",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "a9c8ba6167345c01",
+          "playerName": "B. Aaronson",
           "goals": 1,
           "clubs": [
             {
@@ -140,12 +228,12 @@
           ]
         },
         {
-          "playerKey": "8b47f8959b8c706e",
-          "playerName": "Alysson",
+          "playerKey": "7553486b2a468fa2",
+          "playerName": "B. Barcola",
           "goals": 1,
           "clubs": [
             {
-              "clubName": "Aston Villa",
+              "clubName": "Liverpool",
               "goals": 1
             }
           ]
@@ -184,13 +272,24 @@
           ]
         },
         {
+          "playerKey": "433f89bee8439fa7",
+          "playerName": "B. Madjo",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Aston Villa",
+              "goals": 2
+            }
+          ]
+        },
+        {
           "playerKey": "9d45ae0247db80c1",
           "playerName": "B. Mbeumo",
-          "goals": 4,
+          "goals": 5,
           "clubs": [
             {
               "clubName": "Manchester United",
-              "goals": 4
+              "goals": 5
             }
           ]
         },
@@ -202,6 +301,17 @@
             {
               "clubName": "Arsenal",
               "goals": 3
+            }
+          ]
+        },
+        {
+          "playerKey": "bbebdaf955699762",
+          "playerName": "B. Thomas-Asante",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Coventry City",
+              "goals": 2
             }
           ]
         },
@@ -230,22 +340,22 @@
         {
           "playerKey": "b6e14c687acc293d",
           "playerName": "Bruno Fernandes",
-          "goals": 3,
+          "goals": 8,
           "clubs": [
             {
               "clubName": "Manchester United",
-              "goals": 3
+              "goals": 8
             }
           ]
         },
         {
           "playerKey": "7f5f93a65332c463",
           "playerName": "Bruno Guimarães",
-          "goals": 2,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Arsenal",
-              "goals": 2
+              "goals": 3
             }
           ]
         },
@@ -261,13 +371,24 @@
           ]
         },
         {
-          "playerKey": "f8520b19af9b635e",
-          "playerName": "C. Gakpo",
+          "playerKey": "2e2db606de256694",
+          "playerName": "C. Bassey",
           "goals": 1,
           "clubs": [
             {
-              "clubName": "Liverpool",
+              "clubName": "Fulham",
               "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "f8520b19af9b635e",
+          "playerName": "C. Gakpo",
+          "goals": 3,
+          "clubs": [
+            {
+              "clubName": "Liverpool",
+              "goals": 3
             }
           ]
         },
@@ -285,21 +406,43 @@
         {
           "playerKey": "f809ebf224fbbbf7",
           "playerName": "C. Kostoulas",
-          "goals": 3,
+          "goals": 6,
           "clubs": [
             {
               "clubName": "Brighton & Hove Albion",
-              "goals": 3
+              "goals": 6
             }
           ]
         },
         {
           "playerKey": "a3fca718ee499ad9",
           "playerName": "C. Palmer",
-          "goals": 2,
+          "goals": 4,
           "clubs": [
             {
               "clubName": "Chelsea",
+              "goals": 4
+            }
+          ]
+        },
+        {
+          "playerKey": "3d7ff68ac9d4ee5e",
+          "playerName": "C. Tzolis",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Arsenal",
+              "goals": 2
+            }
+          ]
+        },
+        {
+          "playerKey": "a46250893b2b59b5",
+          "playerName": "C. Wilson",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Brentford",
               "goals": 2
             }
           ]
@@ -327,23 +470,45 @@
           ]
         },
         {
+          "playerKey": "1be20080ef2ca5c2",
+          "playerName": "D. Brooks",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Bournemouth",
+              "goals": 1
+            }
+          ]
+        },
+        {
           "playerKey": "760d6230d84063f5",
           "playerName": "D. Calvert-Lewin",
-          "goals": 4,
+          "goals": 11,
           "clubs": [
             {
               "clubName": "Leeds United",
-              "goals": 4
+              "goals": 11
             }
           ]
         },
         {
           "playerKey": "3cf4d6e310f7848d",
           "playerName": "D. Gómez",
-          "goals": 1,
+          "goals": 4,
           "clubs": [
             {
               "clubName": "Brighton & Hove Albion",
+              "goals": 4
+            }
+          ]
+        },
+        {
+          "playerKey": "16dd2c0816f619e7",
+          "playerName": "D. James",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Leeds United",
               "goals": 1
             }
           ]
@@ -373,11 +538,11 @@
         {
           "playerKey": "7a5ba7207f9ddd65",
           "playerName": "D. Ndoye",
-          "goals": 2,
+          "goals": 4,
           "clubs": [
             {
               "clubName": "Nottingham Forest",
-              "goals": 2
+              "goals": 4
             }
           ]
         },
@@ -393,34 +558,56 @@
           ]
         },
         {
+          "playerKey": "1d2fbc5fd2899a9b",
+          "playerName": "D. Osorio",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Crystal Palace",
+              "goals": 2
+            }
+          ]
+        },
+        {
           "playerKey": "00fd3626f706d48b",
           "playerName": "D. Ouattara",
-          "goals": 1,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Brentford",
-              "goals": 1
+              "goals": 3
             }
           ]
         },
         {
           "playerKey": "69d9e74a022000de",
           "playerName": "D. Solanke",
-          "goals": 1,
+          "goals": 2,
           "clubs": [
             {
               "clubName": "Tottenham Hotspur",
-              "goals": 1
+              "goals": 2
             }
           ]
         },
         {
           "playerKey": "e7bc03d638169110",
           "playerName": "D. Szoboszlai",
-          "goals": 1,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Liverpool",
+              "goals": 3
+            }
+          ]
+        },
+        {
+          "playerKey": "8d88fb658be8ac1e",
+          "playerName": "E. Anderson",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Manchester City",
               "goals": 1
             }
           ]
@@ -437,24 +624,46 @@
           ]
         },
         {
+          "playerKey": "0ade5417a4cda738",
+          "playerName": "E. Emegha",
+          "goals": 4,
+          "clubs": [
+            {
+              "clubName": "Chelsea",
+              "goals": 4
+            }
+          ]
+        },
+        {
+          "playerKey": "7a61c6b6bb3d3c89",
+          "playerName": "E. Eze",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Arsenal",
+              "goals": 2
+            }
+          ]
+        },
+        {
           "playerKey": "be70c1b2ea8c281e",
           "playerName": "E. Fernández",
-          "goals": 1,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Manchester City",
-              "goals": 1
+              "goals": 3
             }
           ]
         },
         {
           "playerKey": "16ffa1a131ce3688",
           "playerName": "E. Haaland",
-          "goals": 9,
+          "goals": 16,
           "clubs": [
             {
               "clubName": "Manchester City",
-              "goals": 9
+              "goals": 16
             }
           ]
         },
@@ -472,10 +681,32 @@
         {
           "playerKey": "b18f0a6207d7f620",
           "playerName": "E. Le Fée",
-          "goals": 1,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Sunderland",
+              "goals": 3
+            }
+          ]
+        },
+        {
+          "playerKey": "b6ba510365abdc2d",
+          "playerName": "E. Mason-Clark",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Coventry City",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "8df9e466caea2a73",
+          "playerName": "E. Nketiah",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Crystal Palace",
               "goals": 1
             }
           ]
@@ -494,6 +725,61 @@
         {
           "playerKey": "2dde7c08178e98b0",
           "playerName": "Emersonn",
+          "goals": 3,
+          "clubs": [
+            {
+              "clubName": "Ipswich Town",
+              "goals": 3
+            }
+          ]
+        },
+        {
+          "playerKey": "77718ae4508d6ae8",
+          "playerName": "Estêvão",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Chelsea",
+              "goals": 2
+            }
+          ]
+        },
+        {
+          "playerKey": "f5028fdb7777affb",
+          "playerName": "Evanilson",
+          "goals": 6,
+          "clubs": [
+            {
+              "clubName": "Bournemouth",
+              "goals": 6
+            }
+          ]
+        },
+        {
+          "playerKey": "15ce71e1d31f59d7",
+          "playerName": "F. Chiesa",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Liverpool",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "e0ac335032b23011",
+          "playerName": "F. Wirtz",
+          "goals": 4,
+          "clubs": [
+            {
+              "clubName": "Liverpool",
+              "goals": 4
+            }
+          ]
+        },
+        {
+          "playerKey": "38cf64803cd5604b",
+          "playerName": "Florentino",
           "goals": 2,
           "clubs": [
             {
@@ -503,35 +789,24 @@
           ]
         },
         {
-          "playerKey": "f5028fdb7777affb",
-          "playerName": "Evanilson",
+          "playerKey": "bc3b884ff5bf58be",
+          "playerName": "Fábio Carvalho",
           "goals": 3,
           "clubs": [
             {
-              "clubName": "Bournemouth",
-              "goals": 3
-            }
-          ]
-        },
-        {
-          "playerKey": "bc3b884ff5bf58be",
-          "playerName": "Fábio Carvalho",
-          "goals": 1,
-          "clubs": [
-            {
               "clubName": "Brentford",
-              "goals": 1
+              "goals": 3
             }
           ]
         },
         {
           "playerKey": "9b0f6064b37a9a75",
           "playerName": "Gabriel Magalhães",
-          "goals": 1,
+          "goals": 2,
           "clubs": [
             {
               "clubName": "Arsenal",
-              "goals": 1
+              "goals": 2
             }
           ]
         },
@@ -547,46 +822,101 @@
           ]
         },
         {
+          "playerKey": "402014ce82ca6037",
+          "playerName": "H. Armstrong",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Everton",
+              "goals": 1
+            }
+          ]
+        },
+        {
           "playerKey": "d14889f53fe09c1b",
           "playerName": "H. Barnes",
-          "goals": 2,
+          "goals": 10,
           "clubs": [
             {
               "clubName": "Newcastle United",
-              "goals": 2
+              "goals": 10
+            }
+          ]
+        },
+        {
+          "playerKey": "27e1c9cab1dc16fc",
+          "playerName": "H. Larsson",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Fulham",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "401c27507de5722f",
+          "playerName": "I. Ansah",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Hull City",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "3c56bbdfe7ad8978",
+          "playerName": "I. Mbaye",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Aston Villa",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "c58313ac2fd53172",
+          "playerName": "I. Ndiaye",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Manchester City",
+              "goals": 1
             }
           ]
         },
         {
           "playerKey": "835026964f8cfe7a",
           "playerName": "Igor Jesus",
-          "goals": 1,
+          "goals": 2,
           "clubs": [
             {
               "clubName": "Nottingham Forest",
-              "goals": 1
+              "goals": 2
             }
           ]
         },
         {
           "playerKey": "84befb242d60471e",
           "playerName": "Igor Thiago",
-          "goals": 1,
+          "goals": 4,
           "clubs": [
             {
               "clubName": "Brentford",
-              "goals": 1
+              "goals": 4
             }
           ]
         },
         {
           "playerKey": "2f2f6cb03f655761",
           "playerName": "J. Anthony",
-          "goals": 1,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Brentford",
-              "goals": 1
+              "goals": 3
             }
           ]
         },
@@ -604,11 +934,11 @@
         {
           "playerKey": "03f400f3c3e3b652",
           "playerName": "J. Clarke",
-          "goals": 1,
+          "goals": 2,
           "clubs": [
             {
               "clubName": "Ipswich Town",
-              "goals": 1
+              "goals": 2
             }
           ]
         },
@@ -626,10 +956,21 @@
         {
           "playerKey": "401bb16649e68d9c",
           "playerName": "J. Doku",
-          "goals": 1,
+          "goals": 2,
           "clubs": [
             {
               "clubName": "Manchester City",
+              "goals": 2
+            }
+          ]
+        },
+        {
+          "playerKey": "7c2490471ed6e2f1",
+          "playerName": "J. Egan",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Hull City",
               "goals": 1
             }
           ]
@@ -637,11 +978,11 @@
         {
           "playerKey": "889a33e880aaa4b5",
           "playerName": "J. Enciso",
-          "goals": 1,
+          "goals": 2,
           "clubs": [
             {
               "clubName": "Ipswich Town",
-              "goals": 1
+              "goals": 2
             }
           ]
         },
@@ -690,24 +1031,35 @@
           ]
         },
         {
+          "playerKey": "4dff804382fcea26",
+          "playerName": "J. Hill",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Bournemouth",
+              "goals": 1
+            }
+          ]
+        },
+        {
           "playerKey": "b89a2c68c9175367",
           "playerName": "J. Hinshelwood",
-          "goals": 3,
+          "goals": 5,
           "clubs": [
             {
               "clubName": "Brighton & Hove Albion",
-              "goals": 3
+              "goals": 5
             }
           ]
         },
         {
           "playerKey": "beed131c533cc6cf",
           "playerName": "J. Justin",
-          "goals": 1,
+          "goals": 2,
           "clubs": [
             {
               "clubName": "Leeds United",
-              "goals": 1
+              "goals": 2
             }
           ]
         },
@@ -725,11 +1077,11 @@
         {
           "playerKey": "00936328723a04e3",
           "playerName": "J. Kluivert",
-          "goals": 1,
+          "goals": 4,
           "clubs": [
             {
               "clubName": "Bournemouth",
-              "goals": 1
+              "goals": 4
             }
           ]
         },
@@ -747,32 +1099,65 @@
         {
           "playerKey": "aa905e57f64b9542",
           "playerName": "J. Maddison",
-          "goals": 1,
+          "goals": 5,
           "clubs": [
             {
               "clubName": "Tottenham Hotspur",
-              "goals": 1
+              "goals": 5
             }
           ]
         },
         {
           "playerKey": "e19c9cb306d6d373",
           "playerName": "J. Manzambi",
-          "goals": 2,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Aston Villa",
-              "goals": 2
+              "goals": 3
+            }
+          ]
+        },
+        {
+          "playerKey": "7e972497a3275faa",
+          "playerName": "J. Mateta",
+          "goals": 5,
+          "clubs": [
+            {
+              "clubName": "Crystal Palace",
+              "goals": 5
             }
           ]
         },
         {
           "playerKey": "3f4e1e4224904d92",
           "playerName": "J. McGinn",
-          "goals": 1,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Aston Villa",
+              "goals": 3
+            }
+          ]
+        },
+        {
+          "playerKey": "ec6af581333e39e9",
+          "playerName": "J. Murphy",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Newcastle United",
+              "goals": 2
+            }
+          ]
+        },
+        {
+          "playerKey": "938c3dd24f11d402",
+          "playerName": "J. O'Brien",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Everton",
               "goals": 1
             }
           ]
@@ -791,22 +1176,22 @@
         {
           "playerKey": "342a6275a24baa74",
           "playerName": "J. Rudoni",
-          "goals": 2,
+          "goals": 5,
           "clubs": [
             {
               "clubName": "Coventry City",
-              "goals": 2
+              "goals": 5
             }
           ]
         },
         {
           "playerKey": "a5388c18f5afab39",
           "playerName": "J. Strand Larsen",
-          "goals": 1,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Crystal Palace",
-              "goals": 1
+              "goals": 3
             }
           ]
         },
@@ -822,13 +1207,24 @@
           ]
         },
         {
-          "playerKey": "4a1713f4448848f2",
-          "playerName": "J. van Hecke",
+          "playerKey": "93600c692168db07",
+          "playerName": "J. Timber",
           "goals": 1,
           "clubs": [
             {
-              "clubName": "Tottenham Hotspur",
+              "clubName": "Arsenal",
               "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "4a1713f4448848f2",
+          "playerName": "J. van Hecke",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Tottenham Hotspur",
+              "goals": 2
             }
           ]
         },
@@ -844,23 +1240,78 @@
           ]
         },
         {
+          "playerKey": "f5e48a308d24dd9a",
+          "playerName": "J. Zirkzee",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Manchester United",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "6069d8232a344fbd",
+          "playerName": "Jair Cunha",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "8c0a0d495e8b22a2",
+          "playerName": "Joelinton",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Newcastle United",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "ccb0f3faba8bfe70",
+          "playerName": "João Gomes",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Aston Villa",
+              "goals": 2
+            }
+          ]
+        },
+        {
           "playerKey": "8f817d5800a14904",
           "playerName": "João Pedro",
-          "goals": 5,
+          "goals": 9,
           "clubs": [
             {
               "clubName": "Chelsea",
-              "goals": 5
+              "goals": 9
             }
           ]
         },
         {
           "playerKey": "60d3a4e3c79a9c55",
           "playerName": "K. Ajer",
-          "goals": 1,
+          "goals": 2,
           "clubs": [
             {
               "clubName": "Brentford",
+              "goals": 2
+            }
+          ]
+        },
+        {
+          "playerKey": "10703cbb0c38fce6",
+          "playerName": "K. Danso",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Sunderland",
               "goals": 1
             }
           ]
@@ -868,66 +1319,99 @@
         {
           "playerKey": "462ea9278746f145",
           "playerName": "K. Dewsbury-Hall",
-          "goals": 2,
+          "goals": 4,
           "clubs": [
             {
               "clubName": "Everton",
-              "goals": 2
+              "goals": 4
             }
           ]
         },
         {
           "playerKey": "c00f65357e722c61",
           "playerName": "K. Havertz",
-          "goals": 2,
+          "goals": 7,
           "clubs": [
             {
               "clubName": "Arsenal",
-              "goals": 2
+              "goals": 7
             }
           ]
         },
         {
           "playerKey": "6c47ea4b97a5f3fa",
           "playerName": "K. Lewis-Potter",
-          "goals": 2,
+          "goals": 5,
           "clubs": [
             {
               "clubName": "Brentford",
-              "goals": 2
+              "goals": 5
             }
           ]
         },
         {
           "playerKey": "2c74ab10bee58576",
           "playerName": "K. Schade",
-          "goals": 3,
+          "goals": 4,
           "clubs": [
             {
               "clubName": "Brentford",
-              "goals": 3
+              "goals": 4
+            }
+          ]
+        },
+        {
+          "playerKey": "e1360e260817cba5",
+          "playerName": "K. Tete",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Fulham",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "c5263bfef7a600d3",
+          "playerName": "L. Bergvall",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "7d59f1a40d221d65",
+          "playerName": "L. Colwill",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Chelsea",
+              "goals": 2
             }
           ]
         },
         {
           "playerKey": "2c4c9807dae309c5",
           "playerName": "L. Davis",
-          "goals": 2,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Ipswich Town",
-              "goals": 2
+              "goals": 3
             }
           ]
         },
         {
           "playerKey": "5392835f01158127",
           "playerName": "L. Delap",
-          "goals": 1,
+          "goals": 6,
           "clubs": [
             {
               "clubName": "Nottingham Forest",
-              "goals": 1
+              "goals": 6
             }
           ]
         },
@@ -938,6 +1422,28 @@
           "clubs": [
             {
               "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "d3f71f5a87a23afc",
+          "playerName": "L. Goretzka",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Aston Villa",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "0fb3318c44236244",
+          "playerName": "L. Gourna-Douath",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Hull City",
               "goals": 1
             }
           ]
@@ -954,12 +1460,45 @@
           ]
         },
         {
+          "playerKey": "9a7041e8c9e25939",
+          "playerName": "L. Koumas",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Liverpool",
+              "goals": 1
+            }
+          ]
+        },
+        {
           "playerKey": "4cd92247979d0e1d",
           "playerName": "L. Millar",
           "goals": 1,
           "clubs": [
             {
               "clubName": "Hull City",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "3f11c48f342f22a0",
+          "playerName": "L. O'Nien",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Sunderland",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "44cbb9ebc7bf27db",
+          "playerName": "L. Shaw",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Manchester United",
               "goals": 1
             }
           ]
@@ -976,12 +1515,34 @@
           ]
         },
         {
+          "playerKey": "6250e7d8b5ea78a6",
+          "playerName": "L. Williams-Barnett",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
+        },
+        {
           "playerKey": "0f41403598f15bea",
           "playerName": "M. Belloumi",
-          "goals": 3,
+          "goals": 4,
           "clubs": [
             {
               "clubName": "Hull City",
+              "goals": 4
+            }
+          ]
+        },
+        {
+          "playerKey": "c8d6b3259b8ad7e7",
+          "playerName": "M. Caicedo",
+          "goals": 3,
+          "clubs": [
+            {
+              "clubName": "Chelsea",
               "goals": 3
             }
           ]
@@ -1009,13 +1570,24 @@
           ]
         },
         {
+          "playerKey": "e67a690ab6d6bdcd",
+          "playerName": "M. Fernandez-Pardo",
+          "goals": 3,
+          "clubs": [
+            {
+              "clubName": "Newcastle United",
+              "goals": 3
+            }
+          ]
+        },
+        {
           "playerKey": "74d5290cd1d99c8e",
           "playerName": "M. Gibbs-White",
-          "goals": 1,
+          "goals": 4,
           "clubs": [
             {
               "clubName": "Nottingham Forest",
-              "goals": 1
+              "goals": 4
             }
           ]
         },
@@ -1042,24 +1614,46 @@
           ]
         },
         {
+          "playerKey": "c995fccebd461986",
+          "playerName": "M. Kudus",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "1217730e6574702e",
+          "playerName": "M. Rashford",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Manchester United",
+              "goals": 2
+            }
+          ]
+        },
+        {
           "playerKey": "5ceeba432efde4f3",
           "playerName": "M. Rogers",
-          "goals": 4,
+          "goals": 7,
           "clubs": [
             {
               "clubName": "Chelsea",
-              "goals": 4
+              "goals": 7
             }
           ]
         },
         {
           "playerKey": "637ad6eefd401e64",
           "playerName": "M. Tavernier",
-          "goals": 5,
+          "goals": 6,
           "clubs": [
             {
               "clubName": "Bournemouth",
-              "goals": 5
+              "goals": 6
             }
           ]
         },
@@ -1070,6 +1664,17 @@
           "clubs": [
             {
               "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "cb7c9d52cbb6674a",
+          "playerName": "M. Thiaw",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Newcastle United",
               "goals": 1
             }
           ]
@@ -1088,32 +1693,43 @@
         {
           "playerKey": "f1fc7dfb29f1112a",
           "playerName": "M. Ødegaard",
-          "goals": 2,
+          "goals": 5,
           "clubs": [
             {
               "clubName": "Arsenal",
-              "goals": 2
+              "goals": 5
             }
           ]
         },
         {
           "playerKey": "78c5711c695c68e9",
           "playerName": "Matheus Cunha",
-          "goals": 1,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Manchester United",
-              "goals": 1
+              "goals": 3
             }
           ]
         },
         {
           "playerKey": "8bea1015728bbca0",
           "playerName": "N. Angulo",
-          "goals": 1,
+          "goals": 2,
           "clubs": [
             {
               "clubName": "Sunderland",
+              "goals": 2
+            }
+          ]
+        },
+        {
+          "playerKey": "9801479c36db80e8",
+          "playerName": "N. Elvedi",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Leeds United",
               "goals": 1
             }
           ]
@@ -1121,22 +1737,22 @@
         {
           "playerKey": "f68ea00bc39b4d9b",
           "playerName": "N. Jackson",
-          "goals": 4,
+          "goals": 10,
           "clubs": [
             {
               "clubName": "Aston Villa",
-              "goals": 4
+              "goals": 10
             }
           ]
         },
         {
           "playerKey": "700b5a624da80097",
           "playerName": "N. Madueke",
-          "goals": 1,
+          "goals": 2,
           "clubs": [
             {
               "clubName": "Arsenal",
-              "goals": 1
+              "goals": 2
             }
           ]
         },
@@ -1152,12 +1768,34 @@
           ]
         },
         {
-          "playerKey": "bba93bfd28183bb9",
-          "playerName": "N. Okafor",
+          "playerKey": "3a8d08da3bc43be8",
+          "playerName": "N. Mukiele",
           "goals": 1,
           "clubs": [
             {
+              "clubName": "Sunderland",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "bba93bfd28183bb9",
+          "playerName": "N. Okafor",
+          "goals": 4,
+          "clubs": [
+            {
               "clubName": "Leeds United",
+              "goals": 4
+            }
+          ]
+        },
+        {
+          "playerKey": "064fcacf32fb0008",
+          "playerName": "N. Sadiki",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Sunderland",
               "goals": 1
             }
           ]
@@ -1187,21 +1825,32 @@
         {
           "playerKey": "a9d341df1d5832ee",
           "playerName": "O. McBurnie",
-          "goals": 1,
+          "goals": 7,
           "clubs": [
             {
               "clubName": "Hull City",
-              "goals": 1
+              "goals": 7
             }
           ]
         },
         {
           "playerKey": "1a4369928397b3d1",
           "playerName": "Omar Marmoush",
-          "goals": 1,
+          "goals": 2,
           "clubs": [
             {
               "clubName": "Tottenham Hotspur",
+              "goals": 2
+            }
+          ]
+        },
+        {
+          "playerKey": "f9ef675018a58b77",
+          "playerName": "P. Dorgu",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Manchester United",
               "goals": 1
             }
           ]
@@ -1220,11 +1869,33 @@
         {
           "playerKey": "bec651ddab8055bf",
           "playerName": "P. Groß",
-          "goals": 3,
+          "goals": 6,
           "clubs": [
             {
               "clubName": "Brighton & Hove Albion",
-              "goals": 3
+              "goals": 6
+            }
+          ]
+        },
+        {
+          "playerKey": "ca3d5499ac2a9696",
+          "playerName": "P. Hincapié",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Arsenal",
+              "goals": 2
+            }
+          ]
+        },
+        {
+          "playerKey": "99405214df360b23",
+          "playerName": "Pau Torres",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Aston Villa",
+              "goals": 1
             }
           ]
         },
@@ -1253,11 +1924,11 @@
         {
           "playerKey": "095a8792449e72ae",
           "playerName": "R. Cherki",
-          "goals": 4,
+          "goals": 5,
           "clubs": [
             {
               "clubName": "Manchester City",
-              "goals": 4
+              "goals": 5
             }
           ]
         },
@@ -1268,6 +1939,17 @@
           "clubs": [
             {
               "clubName": "Chelsea",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "4a0d3992c271d3e5",
+          "playerName": "R. Ngumoha",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Liverpool",
               "goals": 1
             }
           ]
@@ -1284,6 +1966,28 @@
           ]
         },
         {
+          "playerKey": "39c277c509f41e47",
+          "playerName": "R. Slater",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Hull City",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "c2e1c3c214adaee0",
+          "playerName": "R. Yates",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            }
+          ]
+        },
+        {
           "playerKey": "ff5fa24d9406d94e",
           "playerName": "Rayan",
           "goals": 1,
@@ -1291,6 +1995,17 @@
             {
               "clubName": "Bournemouth",
               "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "83bade000139903a",
+          "playerName": "Rodrigo Muniz",
+          "goals": 4,
+          "clubs": [
+            {
+              "clubName": "Fulham",
+              "goals": 4
             }
           ]
         },
@@ -1328,6 +2043,17 @@
           ]
         },
         {
+          "playerKey": "a7112f34331ff7cf",
+          "playerName": "S. Longstaff",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Leeds United",
+              "goals": 2
+            }
+          ]
+        },
+        {
           "playerKey": "8207a9a515230507",
           "playerName": "S. Mfuni",
           "goals": 1,
@@ -1339,13 +2065,46 @@
           ]
         },
         {
+          "playerKey": "2b3bf45356286dae",
+          "playerName": "S. Thomas",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Hull City",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "532361a2b33ccb25",
+          "playerName": "T. Awoniyi",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Coventry City",
+              "goals": 2
+            }
+          ]
+        },
+        {
           "playerKey": "3aa47742ba78e8a9",
           "playerName": "T. Barry",
-          "goals": 3,
+          "goals": 7,
           "clubs": [
             {
               "clubName": "Everton",
-              "goals": 3
+              "goals": 7
+            }
+          ]
+        },
+        {
+          "playerKey": "eb36561e54e409a2",
+          "playerName": "T. Dibling",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Everton",
+              "goals": 1
             }
           ]
         },
@@ -1356,6 +2115,28 @@
           "clubs": [
             {
               "clubName": "Everton",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "755f32b9c5a048ee",
+          "playerName": "T. Hume",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Sunderland",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "07582f97bbdb6273",
+          "playerName": "T. Iroegbunam",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Hull City",
               "goals": 1
             }
           ]
@@ -1372,35 +2153,57 @@
           ]
         },
         {
+          "playerKey": "3e18c49464f7a3a8",
+          "playerName": "T. Nyoni",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Liverpool",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "b754671a5dde79b8",
+          "playerName": "T. Sakamoto",
+          "goals": 3,
+          "clubs": [
+            {
+              "clubName": "Coventry City",
+              "goals": 3
+            }
+          ]
+        },
+        {
           "playerKey": "ed93dfde2fcf3c28",
           "playerName": "V. Janelt",
-          "goals": 2,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Brentford",
-              "goals": 2
+              "goals": 3
             }
           ]
         },
         {
           "playerKey": "ee52775cd5695fa0",
           "playerName": "Víctor Muñoz",
-          "goals": 2,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Liverpool",
-              "goals": 2
+              "goals": 3
             }
           ]
         },
         {
           "playerKey": "123e9df130aefa3d",
           "playerName": "W. Isidor",
-          "goals": 1,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Sunderland",
-              "goals": 1
+              "goals": 3
             }
           ]
         },
@@ -1418,10 +2221,43 @@
         {
           "playerKey": "6450940f41a46da4",
           "playerName": "Y. Ayari",
-          "goals": 2,
+          "goals": 4,
           "clubs": [
             {
               "clubName": "Brighton & Hove Albion",
+              "goals": 4
+            }
+          ]
+        },
+        {
+          "playerKey": "048415921e773d41",
+          "playerName": "Y. Gboho",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Coventry City",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "fed17ae352d4b956",
+          "playerName": "Y. Minteh",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "playerKey": "09d808ed914352b1",
+          "playerName": "Y. Tielemans",
+          "goals": 2,
+          "clubs": [
+            {
+              "clubName": "Manchester United",
               "goals": 2
             }
           ]
@@ -1451,11 +2287,11 @@
         {
           "playerKey": "8b5cf93d036542ea",
           "playerName": "Yéremy Pino",
-          "goals": 1,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Crystal Palace",
-              "goals": 1
+              "goals": 3
             }
           ]
         },
@@ -2212,34 +3048,6 @@
           "date": "2026-09-12T14:00:00Z",
           "status": "completed",
           "teams": [
-            "Aston Villa",
-            "Nottingham Forest"
-          ],
-          "scorers": [
-            {
-              "playerKey": "8b47f8959b8c706e",
-              "playerName": "Alysson",
-              "clubName": "Aston Villa",
-              "goals": 1
-            },
-            {
-              "playerKey": "835026964f8cfe7a",
-              "playerName": "Igor Jesus",
-              "clubName": "Nottingham Forest",
-              "goals": 1
-            },
-            {
-              "playerKey": "5392835f01158127",
-              "playerName": "L. Delap",
-              "clubName": "Nottingham Forest",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2026-09-12T14:00:00Z",
-          "status": "completed",
-          "teams": [
             "Bournemouth",
             "Brentford"
           ],
@@ -2261,6 +3069,34 @@
               "playerName": "K. Schade",
               "clubName": "Brentford",
               "goals": 2
+            }
+          ]
+        },
+        {
+          "date": "2026-09-12T14:00:00Z",
+          "status": "completed",
+          "teams": [
+            "Aston Villa",
+            "Nottingham Forest"
+          ],
+          "scorers": [
+            {
+              "playerKey": "8b47f8959b8c706e",
+              "playerName": "Alysson",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "835026964f8cfe7a",
+              "playerName": "Igor Jesus",
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            },
+            {
+              "playerKey": "5392835f01158127",
+              "playerName": "L. Delap",
+              "clubName": "Nottingham Forest",
+              "goals": 1
             }
           ]
         },
@@ -3432,196 +4268,527 @@
         },
         {
           "date": "2026-10-31T12:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Chelsea",
             "Manchester United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "a3fca718ee499ad9",
+              "playerName": "C. Palmer",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "5ceeba432efde4f3",
+              "playerName": "M. Rogers",
+              "clubName": "Chelsea",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-10-31T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Bournemouth",
             "Leeds United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "7b30ac58b2281d56",
+              "playerName": "A. Adli",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "f5028fdb7777affb",
+              "playerName": "Evanilson",
+              "clubName": "Bournemouth",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-10-31T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Brentford",
             "Nottingham Forest"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "84befb242d60471e",
+              "playerName": "Igor Thiago",
+              "clubName": "Brentford",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-10-31T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Coventry City",
             "Sunderland"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "342a6275a24baa74",
+              "playerName": "J. Rudoni",
+              "clubName": "Coventry City",
+              "goals": 1
+            },
+            {
+              "playerKey": "532361a2b33ccb25",
+              "playerName": "T. Awoniyi",
+              "clubName": "Coventry City",
+              "goals": 1
+            },
+            {
+              "playerKey": "b754671a5dde79b8",
+              "playerName": "T. Sakamoto",
+              "clubName": "Coventry City",
+              "goals": 1
+            },
+            {
+              "playerKey": "b18f0a6207d7f620",
+              "playerName": "E. Le Fée",
+              "clubName": "Sunderland",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-10-31T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Hull City",
             "Ipswich Town"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "a9d341df1d5832ee",
+              "playerName": "O. McBurnie",
+              "clubName": "Hull City",
+              "goals": 1
+            },
+            {
+              "playerKey": "07582f97bbdb6273",
+              "playerName": "T. Iroegbunam",
+              "clubName": "Hull City",
+              "goals": 1
+            },
+            {
+              "playerKey": "38cf64803cd5604b",
+              "playerName": "Florentino",
+              "clubName": "Ipswich Town",
+              "goals": 1
+            },
+            {
+              "playerKey": "889a33e880aaa4b5",
+              "playerName": "J. Enciso",
+              "clubName": "Ipswich Town",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-10-31T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Manchester City",
             "Brighton & Hove Albion"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "6450940f41a46da4",
+              "playerName": "Y. Ayari",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-10-31T17:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Tottenham Hotspur",
             "Crystal Palace"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "8183386fe4efefa2",
+              "playerName": "A. Gray",
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            },
+            {
+              "playerKey": "4a1713f4448848f2",
+              "playerName": "J. van Hecke",
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-10-31T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Aston Villa",
             "Fulham"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "f68ea00bc39b4d9b",
+              "playerName": "N. Jackson",
+              "clubName": "Aston Villa",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-01T16:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Liverpool",
             "Arsenal"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "c00f65357e722c61",
+              "playerName": "K. Havertz",
+              "clubName": "Arsenal",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-02T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Newcastle United",
             "Everton"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "3aa47742ba78e8a9",
+              "playerName": "T. Barry",
+              "clubName": "Everton",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-06T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Everton",
             "Coventry City"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "048415921e773d41",
+              "playerName": "Y. Gboho",
+              "clubName": "Coventry City",
+              "goals": 1
+            },
+            {
+              "playerKey": "462ea9278746f145",
+              "playerName": "K. Dewsbury-Hall",
+              "clubName": "Everton",
+              "goals": 1
+            },
+            {
+              "playerKey": "3aa47742ba78e8a9",
+              "playerName": "T. Barry",
+              "clubName": "Everton",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-11-07T12:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Leeds United",
             "Tottenham Hotspur"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "bba93bfd28183bb9",
+              "playerName": "N. Okafor",
+              "clubName": "Leeds United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-07T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Arsenal",
             "Hull City"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "f1fc7dfb29f1112a",
+              "playerName": "M. Ødegaard",
+              "clubName": "Arsenal",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-07T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Fulham",
             "Newcastle United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "83bade000139903a",
+              "playerName": "Rodrigo Muniz",
+              "clubName": "Fulham",
+              "goals": 1
+            },
+            {
+              "playerKey": "ec6af581333e39e9",
+              "playerName": "J. Murphy",
+              "clubName": "Newcastle United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-07T17:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Nottingham Forest",
             "Manchester City"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "095a8792449e72ae",
+              "playerName": "R. Cherki",
+              "clubName": "Manchester City",
+              "goals": 1
+            },
+            {
+              "playerKey": "6069d8232a344fbd",
+              "playerName": "Jair Cunha",
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            },
+            {
+              "playerKey": "5392835f01158127",
+              "playerName": "L. Delap",
+              "clubName": "Nottingham Forest",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-11-08T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Brighton & Hove Albion",
             "Brentford"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "3cf4d6e310f7848d",
+              "playerName": "D. Gómez",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            },
+            {
+              "playerKey": "bec651ddab8055bf",
+              "playerName": "P. Groß",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-08T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Crystal Palace",
             "Liverpool"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "8df9e466caea2a73",
+              "playerName": "E. Nketiah",
+              "clubName": "Crystal Palace",
+              "goals": 1
+            },
+            {
+              "playerKey": "bf83421831391d3c",
+              "playerName": "A. Isak",
+              "clubName": "Liverpool",
+              "goals": 1
+            },
+            {
+              "playerKey": "5feef32fb103e9e4",
+              "playerName": "A. Mac Allister",
+              "clubName": "Liverpool",
+              "goals": 1
+            },
+            {
+              "playerKey": "e0ac335032b23011",
+              "playerName": "F. Wirtz",
+              "clubName": "Liverpool",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-08T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Ipswich Town",
             "Bournemouth"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "f5028fdb7777affb",
+              "playerName": "Evanilson",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "03f400f3c3e3b652",
+              "playerName": "J. Clarke",
+              "clubName": "Ipswich Town",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-08T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Sunderland",
             "Chelsea"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "b18f0a6207d7f620",
+              "playerName": "E. Le Fée",
+              "clubName": "Sunderland",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-08T16:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Manchester United",
             "Aston Villa"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "8b47f8959b8c706e",
+              "playerName": "Alysson",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "3f4e1e4224904d92",
+              "playerName": "J. McGinn",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "d3f71f5a87a23afc",
+              "playerName": "L. Goretzka",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "f68ea00bc39b4d9b",
+              "playerName": "N. Jackson",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "b6e14c687acc293d",
+              "playerName": "Bruno Fernandes",
+              "clubName": "Manchester United",
+              "goals": 1
+            },
+            {
+              "playerKey": "f5e48a308d24dd9a",
+              "playerName": "J. Zirkzee",
+              "clubName": "Manchester United",
+              "goals": 1
+            },
+            {
+              "playerKey": "f9ef675018a58b77",
+              "playerName": "P. Dorgu",
+              "clubName": "Manchester United",
+              "goals": 1
+            },
+            {
+              "playerKey": "09d808ed914352b1",
+              "playerName": "Y. Tielemans",
+              "clubName": "Manchester United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-21T12:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Manchester City",
             "Fulham"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "83bade000139903a",
+              "playerName": "Rodrigo Muniz",
+              "clubName": "Fulham",
+              "goals": 1
+            },
+            {
+              "playerKey": "8d88fb658be8ac1e",
+              "playerName": "E. Anderson",
+              "clubName": "Manchester City",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-21T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
+          "teams": [
+            "Bournemouth",
+            "Nottingham Forest"
+          ],
+          "scorers": [
+            {
+              "playerKey": "f5028fdb7777affb",
+              "playerName": "Evanilson",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "00936328723a04e3",
+              "playerName": "J. Kluivert",
+              "clubName": "Bournemouth",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2026-11-21T15:00:00Z",
+          "status": "completed",
           "teams": [
             "Aston Villa",
             "Sunderland"
@@ -3630,223 +4797,587 @@
         },
         {
           "date": "2026-11-21T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Bournemouth",
-            "Nottingham Forest"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2026-11-21T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Chelsea",
             "Leeds United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "0ade5417a4cda738",
+              "playerName": "E. Emegha",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "a9c8ba6167345c01",
+              "playerName": "B. Aaronson",
+              "clubName": "Leeds United",
+              "goals": 1
+            },
+            {
+              "playerKey": "760d6230d84063f5",
+              "playerName": "D. Calvert-Lewin",
+              "clubName": "Leeds United",
+              "goals": 1
+            },
+            {
+              "playerKey": "bba93bfd28183bb9",
+              "playerName": "N. Okafor",
+              "clubName": "Leeds United",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-11-21T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Coventry City",
             "Crystal Palace"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "532361a2b33ccb25",
+              "playerName": "T. Awoniyi",
+              "clubName": "Coventry City",
+              "goals": 1
+            },
+            {
+              "playerKey": "b754671a5dde79b8",
+              "playerName": "T. Sakamoto",
+              "clubName": "Coventry City",
+              "goals": 1
+            },
+            {
+              "playerKey": "a5388c18f5afab39",
+              "playerName": "J. Strand Larsen",
+              "clubName": "Crystal Palace",
+              "goals": 1
+            },
+            {
+              "playerKey": "8b5cf93d036542ea",
+              "playerName": "Yéremy Pino",
+              "clubName": "Crystal Palace",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-21T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Tottenham Hotspur",
             "Ipswich Town"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "69d9e74a022000de",
+              "playerName": "D. Solanke",
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            },
+            {
+              "playerKey": "6250e7d8b5ea78a6",
+              "playerName": "L. Williams-Barnett",
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-21T17:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Newcastle United",
             "Arsenal"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "7a61c6b6bb3d3c89",
+              "playerName": "E. Eze",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "700b5a624da80097",
+              "playerName": "N. Madueke",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "d14889f53fe09c1b",
+              "playerName": "H. Barnes",
+              "clubName": "Newcastle United",
+              "goals": 1
+            },
+            {
+              "playerKey": "cb7c9d52cbb6674a",
+              "playerName": "M. Thiaw",
+              "clubName": "Newcastle United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-22T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Hull City",
             "Brighton & Hove Albion"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "a9d341df1d5832ee",
+              "playerName": "O. McBurnie",
+              "clubName": "Hull City",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-11-22T16:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Liverpool",
             "Manchester United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "e7bc03d638169110",
+              "playerName": "D. Szoboszlai",
+              "clubName": "Liverpool",
+              "goals": 1
+            },
+            {
+              "playerKey": "e0ac335032b23011",
+              "playerName": "F. Wirtz",
+              "clubName": "Liverpool",
+              "goals": 1
+            },
+            {
+              "playerKey": "4a0d3992c271d3e5",
+              "playerName": "R. Ngumoha",
+              "clubName": "Liverpool",
+              "goals": 1
+            },
+            {
+              "playerKey": "ee52775cd5695fa0",
+              "playerName": "Víctor Muñoz",
+              "clubName": "Liverpool",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-23T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Brentford",
             "Everton"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "bc3b884ff5bf58be",
+              "playerName": "Fábio Carvalho",
+              "clubName": "Brentford",
+              "goals": 1
+            },
+            {
+              "playerKey": "6c47ea4b97a5f3fa",
+              "playerName": "K. Lewis-Potter",
+              "clubName": "Brentford",
+              "goals": 2
+            },
+            {
+              "playerKey": "ed93dfde2fcf3c28",
+              "playerName": "V. Janelt",
+              "clubName": "Brentford",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-27T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Nottingham Forest",
             "Chelsea"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "0ade5417a4cda738",
+              "playerName": "E. Emegha",
+              "clubName": "Chelsea",
+              "goals": 2
+            },
+            {
+              "playerKey": "835026964f8cfe7a",
+              "playerName": "Igor Jesus",
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            },
+            {
+              "playerKey": "74d5290cd1d99c8e",
+              "playerName": "M. Gibbs-White",
+              "clubName": "Nottingham Forest",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-11-28T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Leeds United",
             "Coventry City"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "760d6230d84063f5",
+              "playerName": "D. Calvert-Lewin",
+              "clubName": "Leeds United",
+              "goals": 1
+            },
+            {
+              "playerKey": "a7112f34331ff7cf",
+              "playerName": "S. Longstaff",
+              "clubName": "Leeds United",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-11-28T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Manchester United",
             "Brentford"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "a46250893b2b59b5",
+              "playerName": "C. Wilson",
+              "clubName": "Brentford",
+              "goals": 2
+            },
+            {
+              "playerKey": "60d3a4e3c79a9c55",
+              "playerName": "K. Ajer",
+              "clubName": "Brentford",
+              "goals": 1
+            },
+            {
+              "playerKey": "2c74ab10bee58576",
+              "playerName": "K. Schade",
+              "clubName": "Brentford",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-28T17:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Ipswich Town",
             "Aston Villa"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "8b47f8959b8c706e",
+              "playerName": "Alysson",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "ccb0f3faba8bfe70",
+              "playerName": "João Gomes",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "2dde7c08178e98b0",
+              "playerName": "Emersonn",
+              "clubName": "Ipswich Town",
+              "goals": 1
+            },
+            {
+              "playerKey": "2c4c9807dae309c5",
+              "playerName": "L. Davis",
+              "clubName": "Ipswich Town",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-29T12:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Everton",
             "Liverpool"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "e7bc03d638169110",
+              "playerName": "D. Szoboszlai",
+              "clubName": "Liverpool",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-29T14:05:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Brighton & Hove Albion",
             "Newcastle United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "d14889f53fe09c1b",
+              "playerName": "H. Barnes",
+              "clubName": "Newcastle United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-29T14:05:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Crystal Palace",
             "Hull City"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "c277d2326058d83c",
+              "playerName": "A. Wharton",
+              "clubName": "Crystal Palace",
+              "goals": 1
+            },
+            {
+              "playerKey": "a5388c18f5afab39",
+              "playerName": "J. Strand Larsen",
+              "clubName": "Crystal Palace",
+              "goals": 1
+            },
+            {
+              "playerKey": "a9d341df1d5832ee",
+              "playerName": "O. McBurnie",
+              "clubName": "Hull City",
+              "goals": 1
+            },
+            {
+              "playerKey": "39c277c509f41e47",
+              "playerName": "R. Slater",
+              "clubName": "Hull City",
+              "goals": 1
+            },
+            {
+              "playerKey": "2b3bf45356286dae",
+              "playerName": "S. Thomas",
+              "clubName": "Hull City",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-29T14:05:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Fulham",
             "Bournemouth"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "00936328723a04e3",
+              "playerName": "J. Kluivert",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "637ad6eefd401e64",
+              "playerName": "M. Tavernier",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "83bade000139903a",
+              "playerName": "Rodrigo Muniz",
+              "clubName": "Fulham",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-11-29T14:05:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Sunderland",
             "Tottenham Hotspur"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "aa905e57f64b9542",
+              "playerName": "J. Maddison",
+              "clubName": "Tottenham Hotspur",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-11-29T16:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Arsenal",
             "Manchester City"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "93600c692168db07",
+              "playerName": "J. Timber",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "c00f65357e722c61",
+              "playerName": "K. Havertz",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "be70c1b2ea8c281e",
+              "playerName": "E. Fernández",
+              "clubName": "Manchester City",
+              "goals": 1
+            },
+            {
+              "playerKey": "16ffa1a131ce3688",
+              "playerName": "E. Haaland",
+              "clubName": "Manchester City",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-01T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Coventry City",
             "Ipswich Town"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "bbebdaf955699762",
+              "playerName": "B. Thomas-Asante",
+              "clubName": "Coventry City",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-12-02T19:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Chelsea",
             "Crystal Palace"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "77718ae4508d6ae8",
+              "playerName": "Estêvão",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "7d59f1a40d221d65",
+              "playerName": "L. Colwill",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "7e972497a3275faa",
+              "playerName": "J. Mateta",
+              "clubName": "Crystal Palace",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-02T19:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Hull City",
             "Nottingham Forest"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "a9d341df1d5832ee",
+              "playerName": "O. McBurnie",
+              "clubName": "Hull City",
+              "goals": 1
+            },
+            {
+              "playerKey": "c2e1c3c214adaee0",
+              "playerName": "R. Yates",
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-02T19:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Liverpool",
             "Sunderland"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "7553486b2a468fa2",
+              "playerName": "B. Barcola",
+              "clubName": "Liverpool",
+              "goals": 1
+            },
+            {
+              "playerKey": "e0ac335032b23011",
+              "playerName": "F. Wirtz",
+              "clubName": "Liverpool",
+              "goals": 1
+            },
+            {
+              "playerKey": "123e9df130aefa3d",
+              "playerName": "W. Isidor",
+              "clubName": "Sunderland",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-02T19:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Manchester City",
             "Leeds United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "be70c1b2ea8c281e",
+              "playerName": "E. Fernández",
+              "clubName": "Manchester City",
+              "goals": 1
+            },
+            {
+              "playerKey": "16ffa1a131ce3688",
+              "playerName": "E. Haaland",
+              "clubName": "Manchester City",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-02T20:15:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Aston Villa",
-            "Everton"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2026-12-02T20:15:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Bournemouth",
             "Brighton & Hove Albion"
@@ -3855,79 +5386,241 @@
         },
         {
           "date": "2026-12-02T20:15:00Z",
-          "status": "scheduled",
+          "status": "completed",
+          "teams": [
+            "Aston Villa",
+            "Everton"
+          ],
+          "scorers": [
+            {
+              "playerKey": "433f89bee8439fa7",
+              "playerName": "B. Madjo",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "ccb0f3faba8bfe70",
+              "playerName": "João Gomes",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "938c3dd24f11d402",
+              "playerName": "J. O'Brien",
+              "clubName": "Everton",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02T20:15:00Z",
+          "status": "completed",
           "teams": [
             "Brentford",
             "Arsenal"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "7a61c6b6bb3d3c89",
+              "playerName": "E. Eze",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "00fd3626f706d48b",
+              "playerName": "D. Ouattara",
+              "clubName": "Brentford",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-02T20:15:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Newcastle United",
             "Manchester United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "44cbb9ebc7bf27db",
+              "playerName": "L. Shaw",
+              "clubName": "Manchester United",
+              "goals": 1
+            },
+            {
+              "playerKey": "d14889f53fe09c1b",
+              "playerName": "H. Barnes",
+              "clubName": "Newcastle United",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-12-03T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Tottenham Hotspur",
             "Fulham"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "83bade000139903a",
+              "playerName": "Rodrigo Muniz",
+              "clubName": "Fulham",
+              "goals": 1
+            },
+            {
+              "playerKey": "c5263bfef7a600d3",
+              "playerName": "L. Bergvall",
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-05T12:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Chelsea",
             "Liverpool"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "0ade5417a4cda738",
+              "playerName": "E. Emegha",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "77718ae4508d6ae8",
+              "playerName": "Estêvão",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "c8d6b3259b8ad7e7",
+              "playerName": "M. Caicedo",
+              "clubName": "Chelsea",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-05T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Aston Villa",
-            "Crystal Palace"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2026-12-05T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Bournemouth",
             "Hull City"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "0fb3318c44236244",
+              "playerName": "L. Gourna-Douath",
+              "clubName": "Hull City",
+              "goals": 1
+            },
+            {
+              "playerKey": "0f41403598f15bea",
+              "playerName": "M. Belloumi",
+              "clubName": "Hull City",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-05T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
+          "teams": [
+            "Aston Villa",
+            "Crystal Palace"
+          ],
+          "scorers": [
+            {
+              "playerKey": "8b47f8959b8c706e",
+              "playerName": "Alysson",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "433f89bee8439fa7",
+              "playerName": "B. Madjo",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "3c56bbdfe7ad8978",
+              "playerName": "I. Mbaye",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "7e972497a3275faa",
+              "playerName": "J. Mateta",
+              "clubName": "Crystal Palace",
+              "goals": 2
+            },
+            {
+              "playerKey": "8b5cf93d036542ea",
+              "playerName": "Yéremy Pino",
+              "clubName": "Crystal Palace",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05T15:00:00Z",
+          "status": "completed",
           "teams": [
             "Leeds United",
             "Ipswich Town"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "38cf64803cd5604b",
+              "playerName": "Florentino",
+              "clubName": "Ipswich Town",
+              "goals": 1
+            },
+            {
+              "playerKey": "760d6230d84063f5",
+              "playerName": "D. Calvert-Lewin",
+              "clubName": "Leeds United",
+              "goals": 2
+            }
+          ]
         },
         {
-          "date": "2026-12-05T15:00:00Z",
-          "status": "scheduled",
+          "date": "2026-12-05T16:35:00Z",
+          "status": "completed",
           "teams": [
             "Manchester United",
             "Coventry City"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "342a6275a24baa74",
+              "playerName": "J. Rudoni",
+              "clubName": "Coventry City",
+              "goals": 1
+            },
+            {
+              "playerKey": "b6e14c687acc293d",
+              "playerName": "Bruno Fernandes",
+              "clubName": "Manchester United",
+              "goals": 1
+            },
+            {
+              "playerKey": "78c5711c695c68e9",
+              "playerName": "Matheus Cunha",
+              "clubName": "Manchester United",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-12-05T17:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Nottingham Forest",
             "Brighton & Hove Albion"
@@ -3936,61 +5629,139 @@
         },
         {
           "date": "2026-12-05T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Brentford",
             "Manchester City"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "84befb242d60471e",
+              "playerName": "Igor Thiago",
+              "clubName": "Brentford",
+              "goals": 1
+            },
+            {
+              "playerKey": "16ffa1a131ce3688",
+              "playerName": "E. Haaland",
+              "clubName": "Manchester City",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-06T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Everton",
             "Fulham"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "462ea9278746f145",
+              "playerName": "K. Dewsbury-Hall",
+              "clubName": "Everton",
+              "goals": 1
+            },
+            {
+              "playerKey": "3aa47742ba78e8a9",
+              "playerName": "T. Barry",
+              "clubName": "Everton",
+              "goals": 1
+            },
+            {
+              "playerKey": "27e1c9cab1dc16fc",
+              "playerName": "H. Larsson",
+              "clubName": "Fulham",
+              "goals": 1
+            },
+            {
+              "playerKey": "e1360e260817cba5",
+              "playerName": "K. Tete",
+              "clubName": "Fulham",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-06T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Newcastle United",
             "Sunderland"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "755f32b9c5a048ee",
+              "playerName": "T. Hume",
+              "clubName": "Sunderland",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-06T16:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Tottenham Hotspur",
             "Arsenal"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "9b0f6064b37a9a75",
+              "playerName": "Gabriel Magalhães",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "c995fccebd461986",
+              "playerName": "M. Kudus",
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-12T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Fulham",
             "Brentford"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "2f2f6cb03f655761",
+              "playerName": "J. Anthony",
+              "clubName": "Brentford",
+              "goals": 1
+            },
+            {
+              "playerKey": "6c47ea4b97a5f3fa",
+              "playerName": "K. Lewis-Potter",
+              "clubName": "Brentford",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-12T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Ipswich Town",
             "Newcastle United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "e67a690ab6d6bdcd",
+              "playerName": "M. Fernandez-Pardo",
+              "clubName": "Newcastle United",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-12-12T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Liverpool",
             "Leeds United"
@@ -3999,187 +5770,531 @@
         },
         {
           "date": "2026-12-12T17:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Manchester City",
             "Chelsea"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "a3fca718ee499ad9",
+              "playerName": "C. Palmer",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "7d59f1a40d221d65",
+              "playerName": "L. Colwill",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "5ceeba432efde4f3",
+              "playerName": "M. Rogers",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "16ffa1a131ce3688",
+              "playerName": "E. Haaland",
+              "clubName": "Manchester City",
+              "goals": 1
+            },
+            {
+              "playerKey": "c58313ac2fd53172",
+              "playerName": "I. Ndiaye",
+              "clubName": "Manchester City",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-13T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Arsenal",
             "Bournemouth"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "7f5f93a65332c463",
+              "playerName": "Bruno Guimarães",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "c00f65357e722c61",
+              "playerName": "K. Havertz",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "f1fc7dfb29f1112a",
+              "playerName": "M. Ødegaard",
+              "clubName": "Arsenal",
+              "goals": 2
+            },
+            {
+              "playerKey": "4dff804382fcea26",
+              "playerName": "J. Hill",
+              "clubName": "Bournemouth",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-13T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Brighton & Hove Albion",
             "Everton"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "f809ebf224fbbbf7",
+              "playerName": "C. Kostoulas",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            },
+            {
+              "playerKey": "bec651ddab8055bf",
+              "playerName": "P. Groß",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            },
+            {
+              "playerKey": "eb36561e54e409a2",
+              "playerName": "T. Dibling",
+              "clubName": "Everton",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-13T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Sunderland",
             "Nottingham Forest"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "7a5ba7207f9ddd65",
+              "playerName": "D. Ndoye",
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            },
+            {
+              "playerKey": "5392835f01158127",
+              "playerName": "L. Delap",
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            },
+            {
+              "playerKey": "3f11c48f342f22a0",
+              "playerName": "L. O'Nien",
+              "clubName": "Sunderland",
+              "goals": 1
+            },
+            {
+              "playerKey": "123e9df130aefa3d",
+              "playerName": "W. Isidor",
+              "clubName": "Sunderland",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-13T16:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Coventry City",
             "Aston Villa"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "8b47f8959b8c706e",
+              "playerName": "Alysson",
+              "clubName": "Aston Villa",
+              "goals": 2
+            },
+            {
+              "playerKey": "e19c9cb306d6d373",
+              "playerName": "J. Manzambi",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "f68ea00bc39b4d9b",
+              "playerName": "N. Jackson",
+              "clubName": "Aston Villa",
+              "goals": 3
+            }
+          ]
         },
         {
           "date": "2026-12-13T19:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Crystal Palace",
             "Manchester United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "7e972497a3275faa",
+              "playerName": "J. Mateta",
+              "clubName": "Crystal Palace",
+              "goals": 2
+            },
+            {
+              "playerKey": "9d45ae0247db80c1",
+              "playerName": "B. Mbeumo",
+              "clubName": "Manchester United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-14T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Hull City",
             "Tottenham Hotspur"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "a9d341df1d5832ee",
+              "playerName": "O. McBurnie",
+              "clubName": "Hull City",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-19T12:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Brentford",
             "Newcastle United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "00fd3626f706d48b",
+              "playerName": "D. Ouattara",
+              "clubName": "Brentford",
+              "goals": 1
+            },
+            {
+              "playerKey": "d14889f53fe09c1b",
+              "playerName": "H. Barnes",
+              "clubName": "Newcastle United",
+              "goals": 2
+            },
+            {
+              "playerKey": "8c0a0d495e8b22a2",
+              "playerName": "Joelinton",
+              "clubName": "Newcastle United",
+              "goals": 1
+            },
+            {
+              "playerKey": "e67a690ab6d6bdcd",
+              "playerName": "M. Fernandez-Pardo",
+              "clubName": "Newcastle United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-19T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Bournemouth",
             "Coventry City"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "03b8b5caa26fbdc0",
+              "playerName": "António Silva",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "b754671a5dde79b8",
+              "playerName": "T. Sakamoto",
+              "clubName": "Coventry City",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-19T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Leeds United",
             "Fulham"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "760d6230d84063f5",
+              "playerName": "D. Calvert-Lewin",
+              "clubName": "Leeds United",
+              "goals": 2
+            },
+            {
+              "playerKey": "16dd2c0816f619e7",
+              "playerName": "D. James",
+              "clubName": "Leeds United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-19T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Manchester City",
             "Hull City"
           ],
-          "scorers": []
-        },
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Nottingham Forest",
-            "Everton"
-          ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "401c27507de5722f",
+              "playerName": "I. Ansah",
+              "clubName": "Hull City",
+              "goals": 1
+            },
+            {
+              "playerKey": "16ffa1a131ce3688",
+              "playerName": "E. Haaland",
+              "clubName": "Manchester City",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-12-19T17:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Liverpool",
             "Tottenham Hotspur"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "f8520b19af9b635e",
+              "playerName": "C. Gakpo",
+              "clubName": "Liverpool",
+              "goals": 2
+            },
+            {
+              "playerKey": "aa905e57f64b9542",
+              "playerName": "J. Maddison",
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-20T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Brighton & Hove Albion",
             "Ipswich Town"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "3cf4d6e310f7848d",
+              "playerName": "D. Gómez",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 2
+            },
+            {
+              "playerKey": "bec651ddab8055bf",
+              "playerName": "P. Groß",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            },
+            {
+              "playerKey": "fed17ae352d4b956",
+              "playerName": "Y. Minteh",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-20T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
+          "teams": [
+            "Nottingham Forest",
+            "Everton"
+          ],
+          "scorers": [
+            {
+              "playerKey": "402014ce82ca6037",
+              "playerName": "H. Armstrong",
+              "clubName": "Everton",
+              "goals": 1
+            },
+            {
+              "playerKey": "7a5ba7207f9ddd65",
+              "playerName": "D. Ndoye",
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            },
+            {
+              "playerKey": "5392835f01158127",
+              "playerName": "L. Delap",
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20T14:00:00Z",
+          "status": "completed",
           "teams": [
             "Sunderland",
             "Crystal Palace"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "1d2fbc5fd2899a9b",
+              "playerName": "D. Osorio",
+              "clubName": "Crystal Palace",
+              "goals": 2
+            },
+            {
+              "playerKey": "10703cbb0c38fce6",
+              "playerName": "K. Danso",
+              "clubName": "Sunderland",
+              "goals": 1
+            },
+            {
+              "playerKey": "3a8d08da3bc43be8",
+              "playerName": "N. Mukiele",
+              "clubName": "Sunderland",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-20T16:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Arsenal",
             "Manchester United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "3d7ff68ac9d4ee5e",
+              "playerName": "C. Tzolis",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "c00f65357e722c61",
+              "playerName": "K. Havertz",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "ca3d5499ac2a9696",
+              "playerName": "P. Hincapié",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "b6e14c687acc293d",
+              "playerName": "Bruno Fernandes",
+              "clubName": "Manchester United",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-12-21T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Chelsea",
             "Aston Villa"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "8b47f8959b8c706e",
+              "playerName": "Alysson",
+              "clubName": "Aston Villa",
+              "goals": 2
+            }
+          ]
         },
         {
           "date": "2026-12-26T12:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Aston Villa",
             "Leeds United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "f68ea00bc39b4d9b",
+              "playerName": "N. Jackson",
+              "clubName": "Aston Villa",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-26T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Everton",
             "Sunderland"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "8bea1015728bbca0",
+              "playerName": "N. Angulo",
+              "clubName": "Sunderland",
+              "goals": 1
+            },
+            {
+              "playerKey": "064fcacf32fb0008",
+              "playerName": "N. Sadiki",
+              "clubName": "Sunderland",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-26T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Fulham",
             "Brighton & Hove Albion"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "f809ebf224fbbbf7",
+              "playerName": "C. Kostoulas",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            },
+            {
+              "playerKey": "b89a2c68c9175367",
+              "playerName": "J. Hinshelwood",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 2
+            },
+            {
+              "playerKey": "6450940f41a46da4",
+              "playerName": "Y. Ayari",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-26T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Ipswich Town",
             "Brentford"
@@ -4188,79 +6303,195 @@
         },
         {
           "date": "2026-12-26T15:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Tottenham Hotspur",
             "Bournemouth"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "aa905e57f64b9542",
+              "playerName": "J. Maddison",
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-26T17:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Hull City",
             "Liverpool"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "7c2490471ed6e2f1",
+              "playerName": "J. Egan",
+              "clubName": "Hull City",
+              "goals": 1
+            },
+            {
+              "playerKey": "5feef32fb103e9e4",
+              "playerName": "A. Mac Allister",
+              "clubName": "Liverpool",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-26T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Newcastle United",
             "Manchester City"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "16ffa1a131ce3688",
+              "playerName": "E. Haaland",
+              "clubName": "Manchester City",
+              "goals": 1
+            },
+            {
+              "playerKey": "401bb16649e68d9c",
+              "playerName": "J. Doku",
+              "clubName": "Manchester City",
+              "goals": 1
+            },
+            {
+              "playerKey": "ec6af581333e39e9",
+              "playerName": "J. Murphy",
+              "clubName": "Newcastle United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-27T14:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Coventry City",
             "Chelsea"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "8f817d5800a14904",
+              "playerName": "João Pedro",
+              "clubName": "Chelsea",
+              "goals": 3
+            },
+            {
+              "playerKey": "b6ba510365abdc2d",
+              "playerName": "E. Mason-Clark",
+              "clubName": "Coventry City",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-27T16:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Manchester United",
             "Nottingham Forest"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "1217730e6574702e",
+              "playerName": "M. Rashford",
+              "clubName": "Manchester United",
+              "goals": 1
+            },
+            {
+              "playerKey": "09d808ed914352b1",
+              "playerName": "Y. Tielemans",
+              "clubName": "Manchester United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-27T19:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Crystal Palace",
             "Arsenal"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "c00f65357e722c61",
+              "playerName": "K. Havertz",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "9a5eaad672bf287b",
+              "playerName": "A. Disasi",
+              "clubName": "Crystal Palace",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-29T19:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Hull City",
             "Leeds United"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "c79be014d46ed881",
+              "playerName": "A. Stach",
+              "clubName": "Leeds United",
+              "goals": 2
+            },
+            {
+              "playerKey": "760d6230d84063f5",
+              "playerName": "D. Calvert-Lewin",
+              "clubName": "Leeds United",
+              "goals": 1
+            },
+            {
+              "playerKey": "beed131c533cc6cf",
+              "playerName": "J. Justin",
+              "clubName": "Leeds United",
+              "goals": 1
+            },
+            {
+              "playerKey": "9801479c36db80e8",
+              "playerName": "N. Elvedi",
+              "clubName": "Leeds United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-29T19:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Tottenham Hotspur",
             "Brighton & Hove Albion"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "f809ebf224fbbbf7",
+              "playerName": "C. Kostoulas",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            },
+            {
+              "playerKey": "1a4369928397b3d1",
+              "playerName": "Omar Marmoush",
+              "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-29T20:15:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Everton",
             "Manchester City"
@@ -4269,66 +6500,217 @@
         },
         {
           "date": "2026-12-30T19:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Coventry City",
             "Brentford"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "bc3b884ff5bf58be",
+              "playerName": "Fábio Carvalho",
+              "clubName": "Brentford",
+              "goals": 1
+            },
+            {
+              "playerKey": "84befb242d60471e",
+              "playerName": "Igor Thiago",
+              "clubName": "Brentford",
+              "goals": 1
+            },
+            {
+              "playerKey": "2f2f6cb03f655761",
+              "playerName": "J. Anthony",
+              "clubName": "Brentford",
+              "goals": 1
+            },
+            {
+              "playerKey": "342a6275a24baa74",
+              "playerName": "J. Rudoni",
+              "clubName": "Coventry City",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-30T19:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Crystal Palace",
             "Bournemouth"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "1be20080ef2ca5c2",
+              "playerName": "D. Brooks",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "00936328723a04e3",
+              "playerName": "J. Kluivert",
+              "clubName": "Bournemouth",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-30T19:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Fulham",
             "Arsenal"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "3d7ff68ac9d4ee5e",
+              "playerName": "C. Tzolis",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "ca3d5499ac2a9696",
+              "playerName": "P. Hincapié",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "2e2db606de256694",
+              "playerName": "C. Bassey",
+              "clubName": "Fulham",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-30T19:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Manchester United",
             "Sunderland"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "b6e14c687acc293d",
+              "playerName": "Bruno Fernandes",
+              "clubName": "Manchester United",
+              "goals": 1
+            },
+            {
+              "playerKey": "1217730e6574702e",
+              "playerName": "M. Rashford",
+              "clubName": "Manchester United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-30T19:30:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Newcastle United",
             "Nottingham Forest"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "d14889f53fe09c1b",
+              "playerName": "H. Barnes",
+              "clubName": "Newcastle United",
+              "goals": 2
+            },
+            {
+              "playerKey": "5392835f01158127",
+              "playerName": "L. Delap",
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            },
+            {
+              "playerKey": "74d5290cd1d99c8e",
+              "playerName": "M. Gibbs-White",
+              "clubName": "Nottingham Forest",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-30T20:15:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Aston Villa",
             "Liverpool"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "3f4e1e4224904d92",
+              "playerName": "J. McGinn",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "99405214df360b23",
+              "playerName": "Pau Torres",
+              "clubName": "Aston Villa",
+              "goals": 1
+            },
+            {
+              "playerKey": "5feef32fb103e9e4",
+              "playerName": "A. Mac Allister",
+              "clubName": "Liverpool",
+              "goals": 1
+            },
+            {
+              "playerKey": "15ce71e1d31f59d7",
+              "playerName": "F. Chiesa",
+              "clubName": "Liverpool",
+              "goals": 1
+            },
+            {
+              "playerKey": "e0ac335032b23011",
+              "playerName": "F. Wirtz",
+              "clubName": "Liverpool",
+              "goals": 1
+            },
+            {
+              "playerKey": "9a7041e8c9e25939",
+              "playerName": "L. Koumas",
+              "clubName": "Liverpool",
+              "goals": 1
+            },
+            {
+              "playerKey": "3e18c49464f7a3a8",
+              "playerName": "T. Nyoni",
+              "clubName": "Liverpool",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2026-12-30T20:15:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Ipswich Town",
             "Chelsea"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "8f817d5800a14904",
+              "playerName": "João Pedro",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "c8d6b3259b8ad7e7",
+              "playerName": "M. Caicedo",
+              "clubName": "Chelsea",
+              "goals": 2
+            },
+            {
+              "playerKey": "5ceeba432efde4f3",
+              "playerName": "M. Rogers",
+              "clubName": "Chelsea",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2027-01-01T20:00:00Z",
@@ -4511,29 +6893,11 @@
           "scorers": []
         },
         {
-          "date": "2027-01-16T15:00:00Z",
+          "date": "2027-01-16T12:30:00Z",
           "status": "scheduled",
           "teams": [
-            "Aston Villa",
-            "Manchester United"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-01-16T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Bournemouth",
-            "Ipswich Town"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-01-16T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Brentford",
-            "Brighton & Hove Albion"
+            "Coventry City",
+            "Everton"
           ],
           "scorers": []
         },
@@ -4543,15 +6907,6 @@
           "teams": [
             "Chelsea",
             "Sunderland"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-01-16T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Coventry City",
-            "Everton"
           ],
           "scorers": []
         },
@@ -4592,7 +6947,25 @@
           "scorers": []
         },
         {
-          "date": "2027-01-16T15:00:00Z",
+          "date": "2027-01-16T17:30:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Aston Villa",
+            "Manchester United"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-01-17T14:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Bournemouth",
+            "Ipswich Town"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-01-17T16:30:00Z",
           "status": "scheduled",
           "teams": [
             "Tottenham Hotspur",
@@ -4601,38 +6974,11 @@
           "scorers": []
         },
         {
-          "date": "2027-01-23T15:00:00Z",
+          "date": "2027-01-18T20:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Arsenal",
-            "Newcastle United"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-01-23T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Brighton & Hove Albion",
-            "Manchester City"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-01-23T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Crystal Palace",
-            "Tottenham Hotspur"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-01-23T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Everton",
-            "Brentford"
+            "Brentford",
+            "Brighton & Hove Albion"
           ],
           "scorers": []
         },
@@ -4655,25 +7001,43 @@
           "scorers": []
         },
         {
-          "date": "2027-01-23T15:00:00Z",
+          "date": "2027-01-23T17:30:00Z",
           "status": "scheduled",
           "teams": [
-            "Leeds United",
-            "Chelsea"
+            "Arsenal",
+            "Newcastle United"
           ],
           "scorers": []
         },
         {
-          "date": "2027-01-23T15:00:00Z",
+          "date": "2027-01-23T20:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Manchester United",
-            "Liverpool"
+            "Brighton & Hove Albion",
+            "Manchester City"
           ],
           "scorers": []
         },
         {
-          "date": "2027-01-23T15:00:00Z",
+          "date": "2027-01-24T14:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Crystal Palace",
+            "Tottenham Hotspur"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-01-24T14:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Everton",
+            "Brentford"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-01-24T14:00:00Z",
           "status": "scheduled",
           "teams": [
             "Nottingham Forest",
@@ -4682,11 +7046,38 @@
           "scorers": []
         },
         {
-          "date": "2027-01-23T15:00:00Z",
+          "date": "2027-01-24T14:00:00Z",
           "status": "scheduled",
           "teams": [
             "Sunderland",
             "Coventry City"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-01-24T16:30:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Manchester United",
+            "Liverpool"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-01-25T20:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Leeds United",
+            "Chelsea"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-01-30T12:30:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Liverpool",
+            "Everton"
           ],
           "scorers": []
         },
@@ -4703,22 +7094,13 @@
           "date": "2027-01-30T15:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Bournemouth",
-            "Fulham"
+            "Newcastle United",
+            "Brighton & Hove Albion"
           ],
           "scorers": []
         },
         {
-          "date": "2027-01-30T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Brentford",
-            "Manchester United"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-01-30T15:00:00Z",
+          "date": "2027-01-30T17:30:00Z",
           "status": "scheduled",
           "teams": [
             "Chelsea",
@@ -4727,7 +7109,16 @@
           "scorers": []
         },
         {
-          "date": "2027-01-30T15:00:00Z",
+          "date": "2027-01-31T14:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Bournemouth",
+            "Fulham"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-01-31T14:00:00Z",
           "status": "scheduled",
           "teams": [
             "Coventry City",
@@ -4736,7 +7127,7 @@
           "scorers": []
         },
         {
-          "date": "2027-01-30T15:00:00Z",
+          "date": "2027-01-31T14:00:00Z",
           "status": "scheduled",
           "teams": [
             "Hull City",
@@ -4745,34 +7136,7 @@
           "scorers": []
         },
         {
-          "date": "2027-01-30T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Liverpool",
-            "Everton"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-01-30T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Manchester City",
-            "Arsenal"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-01-30T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Newcastle United",
-            "Brighton & Hove Albion"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-01-30T15:00:00Z",
+          "date": "2027-01-31T14:00:00Z",
           "status": "scheduled",
           "teams": [
             "Tottenham Hotspur",
@@ -4781,11 +7145,38 @@
           "scorers": []
         },
         {
-          "date": "2027-02-06T15:00:00Z",
+          "date": "2027-01-31T16:30:00Z",
           "status": "scheduled",
           "teams": [
-            "Arsenal",
-            "Liverpool"
+            "Manchester City",
+            "Arsenal"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-01T20:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Brentford",
+            "Manchester United"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-05T20:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Leeds United",
+            "Bournemouth"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-06T12:30:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Ipswich Town",
+            "Tottenham Hotspur"
           ],
           "scorers": []
         },
@@ -4811,51 +7202,6 @@
           "date": "2027-02-06T15:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Everton",
-            "Newcastle United"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-06T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Fulham",
-            "Manchester City"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-06T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Ipswich Town",
-            "Tottenham Hotspur"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-06T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Leeds United",
-            "Bournemouth"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-06T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Manchester United",
-            "Chelsea"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-06T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
             "Nottingham Forest",
             "Brentford"
           ],
@@ -4871,7 +7217,43 @@
           "scorers": []
         },
         {
-          "date": "2027-02-10T20:00:00Z",
+          "date": "2027-02-06T17:30:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Manchester United",
+            "Chelsea"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-07T14:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Everton",
+            "Newcastle United"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-07T14:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Fulham",
+            "Manchester City"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-07T16:30:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Arsenal",
+            "Liverpool"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-09T19:30:00Z",
           "status": "scheduled",
           "teams": [
             "Aston Villa",
@@ -4880,16 +7262,7 @@
           "scorers": []
         },
         {
-          "date": "2027-02-10T20:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Coventry City",
-            "Liverpool"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-10T20:00:00Z",
+          "date": "2027-02-09T19:30:00Z",
           "status": "scheduled",
           "teams": [
             "Crystal Palace",
@@ -4898,25 +7271,7 @@
           "scorers": []
         },
         {
-          "date": "2027-02-10T20:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Everton",
-            "Leeds United"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-10T20:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Fulham",
-            "Nottingham Forest"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-10T20:00:00Z",
+          "date": "2027-02-09T19:30:00Z",
           "status": "scheduled",
           "teams": [
             "Hull City",
@@ -4925,16 +7280,7 @@
           "scorers": []
         },
         {
-          "date": "2027-02-10T20:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Ipswich Town",
-            "Arsenal"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-10T20:00:00Z",
+          "date": "2027-02-09T20:15:00Z",
           "status": "scheduled",
           "teams": [
             "Manchester United",
@@ -4943,7 +7289,34 @@
           "scorers": []
         },
         {
-          "date": "2027-02-10T20:00:00Z",
+          "date": "2027-02-10T19:30:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Coventry City",
+            "Liverpool"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-10T19:30:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Everton",
+            "Leeds United"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-10T19:30:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Fulham",
+            "Nottingham Forest"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-10T19:30:00Z",
           "status": "scheduled",
           "teams": [
             "Newcastle United",
@@ -4952,7 +7325,7 @@
           "scorers": []
         },
         {
-          "date": "2027-02-10T20:00:00Z",
+          "date": "2027-02-10T20:15:00Z",
           "status": "scheduled",
           "teams": [
             "Tottenham Hotspur",
@@ -4961,7 +7334,16 @@
           "scorers": []
         },
         {
-          "date": "2027-02-20T15:00:00Z",
+          "date": "2027-02-11T20:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Ipswich Town",
+            "Arsenal"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-20T12:30:00Z",
           "status": "scheduled",
           "teams": [
             "Arsenal",
@@ -4984,15 +7366,6 @@
           "teams": [
             "Brentford",
             "Coventry City"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-20T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Brighton & Hove Albion",
-            "Tottenham Hotspur"
           ],
           "scorers": []
         },
@@ -5018,13 +7391,13 @@
           "date": "2027-02-20T15:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Liverpool",
-            "Hull City"
+            "Sunderland",
+            "Everton"
           ],
           "scorers": []
         },
         {
-          "date": "2027-02-20T15:00:00Z",
+          "date": "2027-02-20T17:30:00Z",
           "status": "scheduled",
           "teams": [
             "Manchester City",
@@ -5033,7 +7406,16 @@
           "scorers": []
         },
         {
-          "date": "2027-02-20T15:00:00Z",
+          "date": "2027-02-21T14:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Liverpool",
+            "Hull City"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-21T16:30:00Z",
           "status": "scheduled",
           "teams": [
             "Nottingham Forest",
@@ -5042,20 +7424,29 @@
           "scorers": []
         },
         {
-          "date": "2027-02-20T15:00:00Z",
+          "date": "2027-02-22T20:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Sunderland",
-            "Everton"
+            "Brighton & Hove Albion",
+            "Tottenham Hotspur"
           ],
           "scorers": []
         },
         {
-          "date": "2027-02-27T15:00:00Z",
+          "date": "2027-02-26T20:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Aston Villa",
-            "Chelsea"
+            "Fulham",
+            "Leeds United"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-27T12:30:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Hull City",
+            "Manchester City"
           ],
           "scorers": []
         },
@@ -5090,35 +7481,8 @@
           "date": "2027-02-27T15:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Fulham",
-            "Leeds United"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-27T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Hull City",
-            "Manchester City"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-27T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
             "Ipswich Town",
             "Brighton & Hove Albion"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2027-02-27T15:00:00Z",
-          "status": "scheduled",
-          "teams": [
-            "Manchester United",
-            "Arsenal"
           ],
           "scorers": []
         },
@@ -5132,7 +7496,7 @@
           "scorers": []
         },
         {
-          "date": "2027-02-27T15:00:00Z",
+          "date": "2027-02-27T17:30:00Z",
           "status": "scheduled",
           "teams": [
             "Tottenham Hotspur",
@@ -5141,11 +7505,20 @@
           "scorers": []
         },
         {
-          "date": "2027-03-03T20:00:00Z",
+          "date": "2027-02-28T14:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Arsenal",
-            "Crystal Palace"
+            "Aston Villa",
+            "Chelsea"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-02-28T16:30:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Manchester United",
+            "Arsenal"
           ],
           "scorers": []
         },
@@ -5155,6 +7528,15 @@
           "teams": [
             "Bournemouth",
             "Tottenham Hotspur"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2027-03-03T20:00:00Z",
+          "status": "scheduled",
+          "teams": [
+            "Arsenal",
+            "Crystal Palace"
           ],
           "scorers": []
         },
@@ -5234,8 +7616,8 @@
           "date": "2027-03-13T15:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Aston Villa",
-            "Hull City"
+            "Bournemouth",
+            "Newcastle United"
           ],
           "scorers": []
         },
@@ -5243,8 +7625,8 @@
           "date": "2027-03-13T15:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Bournemouth",
-            "Newcastle United"
+            "Aston Villa",
+            "Hull City"
           ],
           "scorers": []
         },
@@ -5414,8 +7796,8 @@
           "date": "2027-04-10T14:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Aston Villa",
-            "Brighton & Hove Albion"
+            "Bournemouth",
+            "Manchester City"
           ],
           "scorers": []
         },
@@ -5423,8 +7805,8 @@
           "date": "2027-04-10T14:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Bournemouth",
-            "Manchester City"
+            "Aston Villa",
+            "Brighton & Hove Albion"
           ],
           "scorers": []
         },
@@ -5594,8 +7976,8 @@
           "date": "2027-04-24T14:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Aston Villa",
-            "Coventry City"
+            "Bournemouth",
+            "Arsenal"
           ],
           "scorers": []
         },
@@ -5603,8 +7985,8 @@
           "date": "2027-04-24T14:00:00Z",
           "status": "scheduled",
           "teams": [
-            "Bournemouth",
-            "Arsenal"
+            "Aston Villa",
+            "Coventry City"
           ],
           "scorers": []
         },
@@ -9384,15 +11766,6 @@
           "date": "2025-08-17T13:00:00Z",
           "status": "completed",
           "teams": [
-            "Chelsea",
-            "Crystal Palace"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2025-08-17T13:00:00Z",
-          "status": "completed",
-          "teams": [
             "Nottingham Forest",
             "Brentford"
           ],
@@ -9416,6 +11789,15 @@
               "goals": 1
             }
           ]
+        },
+        {
+          "date": "2025-08-17T13:00:00Z",
+          "status": "completed",
+          "teams": [
+            "Chelsea",
+            "Crystal Palace"
+          ],
+          "scorers": []
         },
         {
           "date": "2025-08-17T15:30:00Z",
@@ -11284,6 +13666,28 @@
           "date": "2025-10-26T14:00:00Z",
           "status": "completed",
           "teams": [
+            "Bournemouth",
+            "Nottingham Forest"
+          ],
+          "scorers": [
+            {
+              "playerKey": "4f1da9d14d1a7abb",
+              "playerName": "J. Kroupi",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "637ad6eefd401e64",
+              "playerName": "M. Tavernier",
+              "clubName": "Bournemouth",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2025-10-26T14:00:00Z",
+          "status": "completed",
+          "teams": [
             "Arsenal",
             "Crystal Palace"
           ],
@@ -11308,28 +13712,6 @@
               "playerKey": "568a1b9e0146e070",
               "playerName": "M. Cash",
               "clubName": "Aston Villa",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2025-10-26T14:00:00Z",
-          "status": "completed",
-          "teams": [
-            "Bournemouth",
-            "Nottingham Forest"
-          ],
-          "scorers": [
-            {
-              "playerKey": "4f1da9d14d1a7abb",
-              "playerName": "J. Kroupi",
-              "clubName": "Bournemouth",
-              "goals": 1
-            },
-            {
-              "playerKey": "637ad6eefd401e64",
-              "playerName": "M. Tavernier",
-              "clubName": "Bournemouth",
               "goals": 1
             }
           ]
@@ -15164,28 +17546,6 @@
           "date": "2026-02-07T15:00:00Z",
           "status": "completed",
           "teams": [
-            "Arsenal",
-            "Sunderland"
-          ],
-          "scorers": [
-            {
-              "playerKey": "ff436cc6ffb6171b",
-              "playerName": "Martín Zubimendi",
-              "clubName": "Arsenal",
-              "goals": 1
-            },
-            {
-              "playerKey": "6d09633c741bb2c1",
-              "playerName": "V. Gyökeres",
-              "clubName": "Arsenal",
-              "goals": 2
-            }
-          ]
-        },
-        {
-          "date": "2026-02-07T15:00:00Z",
-          "status": "completed",
-          "teams": [
             "Bournemouth",
             "Aston Villa"
           ],
@@ -15201,6 +17561,28 @@
               "playerName": "Rayan",
               "clubName": "Bournemouth",
               "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2026-02-07T15:00:00Z",
+          "status": "completed",
+          "teams": [
+            "Arsenal",
+            "Sunderland"
+          ],
+          "scorers": [
+            {
+              "playerKey": "ff436cc6ffb6171b",
+              "playerName": "Martín Zubimendi",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "6d09633c741bb2c1",
+              "playerName": "V. Gyökeres",
+              "clubName": "Arsenal",
+              "goals": 2
             }
           ]
         },
@@ -24274,6 +26656,34 @@
           "date": "2024-11-23T15:00:00Z",
           "status": "completed",
           "teams": [
+            "Bournemouth",
+            "Brighton & Hove Albion"
+          ],
+          "scorers": [
+            {
+              "playerKey": "1be20080ef2ca5c2",
+              "playerName": "D. Brooks",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "8f817d5800a14904",
+              "playerName": "João Pedro",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            },
+            {
+              "playerKey": "cf4812871fc77e19",
+              "playerName": "K. Mitoma",
+              "clubName": "Brighton & Hove Albion",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2024-11-23T15:00:00Z",
+          "status": "completed",
+          "teams": [
             "Arsenal",
             "Nottingham Forest"
           ],
@@ -24328,34 +26738,6 @@
               "playerKey": "10831496a030af1a",
               "playerName": "J. Devenny",
               "clubName": "Crystal Palace",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2024-11-23T15:00:00Z",
-          "status": "completed",
-          "teams": [
-            "Bournemouth",
-            "Brighton & Hove Albion"
-          ],
-          "scorers": [
-            {
-              "playerKey": "1be20080ef2ca5c2",
-              "playerName": "D. Brooks",
-              "clubName": "Bournemouth",
-              "goals": 1
-            },
-            {
-              "playerKey": "8f817d5800a14904",
-              "playerName": "João Pedro",
-              "clubName": "Brighton & Hove Albion",
-              "goals": 1
-            },
-            {
-              "playerKey": "cf4812871fc77e19",
-              "playerName": "K. Mitoma",
-              "clubName": "Brighton & Hove Albion",
               "goals": 1
             }
           ]
@@ -26378,6 +28760,22 @@
           "date": "2025-01-04T15:00:00Z",
           "status": "completed",
           "teams": [
+            "Bournemouth",
+            "Everton"
+          ],
+          "scorers": [
+            {
+              "playerKey": "1be20080ef2ca5c2",
+              "playerName": "D. Brooks",
+              "clubName": "Bournemouth",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2025-01-04T15:00:00Z",
+          "status": "completed",
+          "teams": [
             "Aston Villa",
             "Leicester City"
           ],
@@ -26398,22 +28796,6 @@
               "playerKey": "744abd1e15fbbcea",
               "playerName": "S. Mavididi",
               "clubName": "Leicester City",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2025-01-04T15:00:00Z",
-          "status": "completed",
-          "teams": [
-            "Bournemouth",
-            "Everton"
-          ],
-          "scorers": [
-            {
-              "playerKey": "1be20080ef2ca5c2",
-              "playerName": "D. Brooks",
-              "clubName": "Bournemouth",
               "goals": 1
             }
           ]
@@ -26646,40 +29028,6 @@
           "date": "2025-01-14T19:30:00Z",
           "status": "completed",
           "teams": [
-            "Chelsea",
-            "Bournemouth"
-          ],
-          "scorers": [
-            {
-              "playerKey": "7d0cfc9bd0d9bdbb",
-              "playerName": "A. Semenyo",
-              "clubName": "Bournemouth",
-              "goals": 1
-            },
-            {
-              "playerKey": "00936328723a04e3",
-              "playerName": "J. Kluivert",
-              "clubName": "Bournemouth",
-              "goals": 1
-            },
-            {
-              "playerKey": "a3fca718ee499ad9",
-              "playerName": "C. Palmer",
-              "clubName": "Chelsea",
-              "goals": 1
-            },
-            {
-              "playerKey": "4e666e873da740c6",
-              "playerName": "R. James",
-              "clubName": "Chelsea",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2025-01-14T19:30:00Z",
-          "status": "completed",
-          "teams": [
             "West Ham United",
             "Fulham"
           ],
@@ -26706,6 +29054,40 @@
               "playerKey": "c5ceaba64a82b38b",
               "playerName": "T. Souček",
               "clubName": "West Ham United",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2025-01-14T19:30:00Z",
+          "status": "completed",
+          "teams": [
+            "Chelsea",
+            "Bournemouth"
+          ],
+          "scorers": [
+            {
+              "playerKey": "7d0cfc9bd0d9bdbb",
+              "playerName": "A. Semenyo",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "00936328723a04e3",
+              "playerName": "J. Kluivert",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "a3fca718ee499ad9",
+              "playerName": "C. Palmer",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "4e666e873da740c6",
+              "playerName": "R. James",
+              "clubName": "Chelsea",
               "goals": 1
             }
           ]
@@ -28028,22 +30410,6 @@
           "date": "2025-02-22T15:00:00Z",
           "status": "completed",
           "teams": [
-            "Arsenal",
-            "West Ham United"
-          ],
-          "scorers": [
-            {
-              "playerKey": "3c58b527d421e62c",
-              "playerName": "J. Bowen",
-              "clubName": "West Ham United",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2025-02-22T15:00:00Z",
-          "status": "completed",
-          "teams": [
             "Bournemouth",
             "Wolverhampton Wanderers"
           ],
@@ -28052,6 +30418,22 @@
               "playerKey": "78c5711c695c68e9",
               "playerName": "Matheus Cunha",
               "clubName": "Wolverhampton Wanderers",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2025-02-22T15:00:00Z",
+          "status": "completed",
+          "teams": [
+            "Arsenal",
+            "West Ham United"
+          ],
+          "scorers": [
+            {
+              "playerKey": "3c58b527d421e62c",
+              "playerName": "J. Bowen",
+              "clubName": "West Ham United",
               "goals": 1
             }
           ]
@@ -28380,6 +30762,31 @@
           "date": "2025-02-26T19:30:00Z",
           "status": "completed",
           "teams": [
+            "Nottingham Forest",
+            "Arsenal"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2025-02-26T19:30:00Z",
+          "status": "completed",
+          "teams": [
+            "Tottenham Hotspur",
+            "Manchester City"
+          ],
+          "scorers": [
+            {
+              "playerKey": "16ffa1a131ce3688",
+              "playerName": "E. Haaland",
+              "clubName": "Manchester City",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2025-02-26T19:30:00Z",
+          "status": "completed",
+          "teams": [
             "Manchester United",
             "Ipswich Town"
           ],
@@ -28400,31 +30807,6 @@
               "playerKey": "e06c0a235ab0cb97",
               "playerName": "M. de Ligt",
               "clubName": "Manchester United",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2025-02-26T19:30:00Z",
-          "status": "completed",
-          "teams": [
-            "Nottingham Forest",
-            "Arsenal"
-          ],
-          "scorers": []
-        },
-        {
-          "date": "2025-02-26T19:30:00Z",
-          "status": "completed",
-          "teams": [
-            "Tottenham Hotspur",
-            "Manchester City"
-          ],
-          "scorers": [
-            {
-              "playerKey": "16ffa1a131ce3688",
-              "playerName": "E. Haaland",
-              "clubName": "Manchester City",
               "goals": 1
             }
           ]
@@ -36827,34 +39209,6 @@
           "date": "2023-10-28T14:00:00Z",
           "status": "completed",
           "teams": [
-            "Arsenal",
-            "Sheffield United"
-          ],
-          "scorers": [
-            {
-              "playerKey": "8df9e466caea2a73",
-              "playerName": "E. Nketiah",
-              "clubName": "Arsenal",
-              "goals": 3
-            },
-            {
-              "playerKey": "38cf3f7d4fdea401",
-              "playerName": "Fábio Vieira",
-              "clubName": "Arsenal",
-              "goals": 1
-            },
-            {
-              "playerKey": "12b6f4b1df42356a",
-              "playerName": "T. Tomiyasu",
-              "clubName": "Arsenal",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2023-10-28T14:00:00Z",
-          "status": "completed",
-          "teams": [
             "Bournemouth",
             "Burnley"
           ],
@@ -36875,6 +39229,34 @@
               "playerKey": "87d2e0b3069d15ae",
               "playerName": "C. Taylor",
               "clubName": "Burnley",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2023-10-28T14:00:00Z",
+          "status": "completed",
+          "teams": [
+            "Arsenal",
+            "Sheffield United"
+          ],
+          "scorers": [
+            {
+              "playerKey": "8df9e466caea2a73",
+              "playerName": "E. Nketiah",
+              "clubName": "Arsenal",
+              "goals": 3
+            },
+            {
+              "playerKey": "38cf3f7d4fdea401",
+              "playerName": "Fábio Vieira",
+              "clubName": "Arsenal",
+              "goals": 1
+            },
+            {
+              "playerKey": "12b6f4b1df42356a",
+              "playerName": "T. Tomiyasu",
+              "clubName": "Arsenal",
               "goals": 1
             }
           ]
@@ -40042,34 +42424,6 @@
           "date": "2024-01-31T19:30:00Z",
           "status": "completed",
           "teams": [
-            "Manchester City",
-            "Burnley"
-          ],
-          "scorers": [
-            {
-              "playerKey": "acbf9d6b3b04ffa2",
-              "playerName": "A. Al-Dakhil",
-              "clubName": "Burnley",
-              "goals": 1
-            },
-            {
-              "playerKey": "bdb6411d90d30491",
-              "playerName": "J. Alvarez",
-              "clubName": "Manchester City",
-              "goals": 2
-            },
-            {
-              "playerKey": "1dfe76c6215655ed",
-              "playerName": "Rodri",
-              "clubName": "Manchester City",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2024-01-31T19:30:00Z",
-          "status": "completed",
-          "teams": [
             "Tottenham Hotspur",
             "Brentford"
           ],
@@ -40102,6 +42456,34 @@
               "playerKey": "4e4dfd79904b2037",
               "playerName": "Richarlison",
               "clubName": "Tottenham Hotspur",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2024-01-31T19:30:00Z",
+          "status": "completed",
+          "teams": [
+            "Manchester City",
+            "Burnley"
+          ],
+          "scorers": [
+            {
+              "playerKey": "acbf9d6b3b04ffa2",
+              "playerName": "A. Al-Dakhil",
+              "clubName": "Burnley",
+              "goals": 1
+            },
+            {
+              "playerKey": "bdb6411d90d30491",
+              "playerName": "J. Alvarez",
+              "clubName": "Manchester City",
+              "goals": 2
+            },
+            {
+              "playerKey": "1dfe76c6215655ed",
+              "playerName": "Rodri",
+              "clubName": "Manchester City",
               "goals": 1
             }
           ]
@@ -42322,28 +44704,6 @@
           "date": "2024-04-02T18:30:00Z",
           "status": "completed",
           "teams": [
-            "Newcastle United",
-            "Everton"
-          ],
-          "scorers": [
-            {
-              "playerKey": "760d6230d84063f5",
-              "playerName": "D. Calvert-Lewin",
-              "clubName": "Everton",
-              "goals": 1
-            },
-            {
-              "playerKey": "bf83421831391d3c",
-              "playerName": "A. Isak",
-              "clubName": "Newcastle United",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2024-04-02T18:30:00Z",
-          "status": "completed",
-          "teams": [
             "Nottingham Forest",
             "Fulham"
           ],
@@ -42370,6 +44730,28 @@
               "playerKey": "74d5290cd1d99c8e",
               "playerName": "M. Gibbs-White",
               "clubName": "Nottingham Forest",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2024-04-02T18:30:00Z",
+          "status": "completed",
+          "teams": [
+            "Newcastle United",
+            "Everton"
+          ],
+          "scorers": [
+            {
+              "playerKey": "760d6230d84063f5",
+              "playerName": "D. Calvert-Lewin",
+              "clubName": "Everton",
+              "goals": 1
+            },
+            {
+              "playerKey": "bf83421831391d3c",
+              "playerName": "A. Isak",
+              "clubName": "Newcastle United",
               "goals": 1
             }
           ]
@@ -48728,6 +51110,15 @@
           "date": "2022-08-31T18:30:00Z",
           "status": "completed",
           "teams": [
+            "Bournemouth",
+            "Wolverhampton Wanderers"
+          ],
+          "scorers": []
+        },
+        {
+          "date": "2022-08-31T18:30:00Z",
+          "status": "completed",
+          "teams": [
             "Arsenal",
             "Aston Villa"
           ],
@@ -48751,15 +51142,6 @@
               "goals": 1
             }
           ]
-        },
-        {
-          "date": "2022-08-31T18:30:00Z",
-          "status": "completed",
-          "teams": [
-            "Bournemouth",
-            "Wolverhampton Wanderers"
-          ],
-          "scorers": []
         },
         {
           "date": "2022-08-31T18:30:00Z",
@@ -53879,22 +56261,6 @@
           "date": "2023-03-15T19:30:00Z",
           "status": "completed",
           "teams": [
-            "Brighton & Hove Albion",
-            "Crystal Palace"
-          ],
-          "scorers": [
-            {
-              "playerKey": "2ca9a14589436b46",
-              "playerName": "S. March",
-              "clubName": "Brighton & Hove Albion",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2023-03-15T19:30:00Z",
-          "status": "completed",
-          "teams": [
             "Southampton",
             "Brentford"
           ],
@@ -53909,6 +56275,22 @@
               "playerKey": "da5c4454575f8748",
               "playerName": "Y. Wissa",
               "clubName": "Brentford",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2023-03-15T19:30:00Z",
+          "status": "completed",
+          "teams": [
+            "Brighton & Hove Albion",
+            "Crystal Palace"
+          ],
+          "scorers": [
+            {
+              "playerKey": "2ca9a14589436b46",
+              "playerName": "S. March",
+              "clubName": "Brighton & Hove Albion",
               "goals": 1
             }
           ]
@@ -54189,6 +56571,34 @@
           "date": "2023-04-01T14:00:00Z",
           "status": "completed",
           "teams": [
+            "Bournemouth",
+            "Fulham"
+          ],
+          "scorers": [
+            {
+              "playerKey": "69d9e74a022000de",
+              "playerName": "D. Solanke",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "637ad6eefd401e64",
+              "playerName": "M. Tavernier",
+              "clubName": "Bournemouth",
+              "goals": 1
+            },
+            {
+              "playerKey": "a5a0cc4c49bf39f1",
+              "playerName": "Andreas Pereira",
+              "clubName": "Fulham",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2023-04-01T14:00:00Z",
+          "status": "completed",
+          "teams": [
             "Arsenal",
             "Leeds United"
           ],
@@ -54215,34 +56625,6 @@
               "playerKey": "4aaad1b08e6b842c",
               "playerName": "R. Kristensen",
               "clubName": "Leeds United",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2023-04-01T14:00:00Z",
-          "status": "completed",
-          "teams": [
-            "Bournemouth",
-            "Fulham"
-          ],
-          "scorers": [
-            {
-              "playerKey": "69d9e74a022000de",
-              "playerName": "D. Solanke",
-              "clubName": "Bournemouth",
-              "goals": 1
-            },
-            {
-              "playerKey": "637ad6eefd401e64",
-              "playerName": "M. Tavernier",
-              "clubName": "Bournemouth",
-              "goals": 1
-            },
-            {
-              "playerKey": "a5a0cc4c49bf39f1",
-              "playerName": "Andreas Pereira",
-              "clubName": "Fulham",
               "goals": 1
             }
           ]
@@ -54510,22 +56892,6 @@
           "date": "2023-04-05T19:00:00Z",
           "status": "completed",
           "teams": [
-            "Manchester United",
-            "Brentford"
-          ],
-          "scorers": [
-            {
-              "playerKey": "1217730e6574702e",
-              "playerName": "M. Rashford",
-              "clubName": "Manchester United",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2023-04-05T19:00:00Z",
-          "status": "completed",
-          "teams": [
             "West Ham United",
             "Newcastle United"
           ],
@@ -54552,6 +56918,22 @@
               "playerKey": "99674dc9ae0dc06e",
               "playerName": "K. Zouma",
               "clubName": "West Ham United",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2023-04-05T19:00:00Z",
+          "status": "completed",
+          "teams": [
+            "Manchester United",
+            "Brentford"
+          ],
+          "scorers": [
+            {
+              "playerKey": "1217730e6574702e",
+              "playerName": "M. Rashford",
+              "clubName": "Manchester United",
               "goals": 1
             }
           ]
@@ -55406,22 +57788,6 @@
           "date": "2023-04-26T18:45:00Z",
           "status": "completed",
           "teams": [
-            "Chelsea",
-            "Brentford"
-          ],
-          "scorers": [
-            {
-              "playerKey": "9d45ae0247db80c1",
-              "playerName": "B. Mbeumo",
-              "clubName": "Brentford",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2023-04-26T18:45:00Z",
-          "status": "completed",
-          "teams": [
             "West Ham United",
             "Liverpool"
           ],
@@ -55442,6 +57808,22 @@
               "playerKey": "fcbf0fafa1c32c1d",
               "playerName": "Lucas Paquetá",
               "clubName": "West Ham United",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2023-04-26T18:45:00Z",
+          "status": "completed",
+          "teams": [
+            "Chelsea",
+            "Brentford"
+          ],
+          "scorers": [
+            {
+              "playerKey": "9d45ae0247db80c1",
+              "playerName": "B. Mbeumo",
+              "clubName": "Brentford",
               "goals": 1
             }
           ]
@@ -63374,40 +65756,6 @@
           "date": "2021-12-01T19:30:00Z",
           "status": "completed",
           "teams": [
-            "Southampton",
-            "Leicester City"
-          ],
-          "scorers": [
-            {
-              "playerKey": "361de41b70b36a4c",
-              "playerName": "J. Evans",
-              "clubName": "Leicester City",
-              "goals": 1
-            },
-            {
-              "playerKey": "aa905e57f64b9542",
-              "playerName": "J. Maddison",
-              "clubName": "Leicester City",
-              "goals": 1
-            },
-            {
-              "playerKey": "5230e25db4747720",
-              "playerName": "C. Adams",
-              "clubName": "Southampton",
-              "goals": 1
-            },
-            {
-              "playerKey": "85f929df9c7d19f8",
-              "playerName": "J. Bednarek",
-              "clubName": "Southampton",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2021-12-01T19:30:00Z",
-          "status": "completed",
-          "teams": [
             "Watford",
             "Chelsea"
           ],
@@ -63462,6 +65810,40 @@
             "Burnley"
           ],
           "scorers": []
+        },
+        {
+          "date": "2021-12-01T19:30:00Z",
+          "status": "completed",
+          "teams": [
+            "Southampton",
+            "Leicester City"
+          ],
+          "scorers": [
+            {
+              "playerKey": "361de41b70b36a4c",
+              "playerName": "J. Evans",
+              "clubName": "Leicester City",
+              "goals": 1
+            },
+            {
+              "playerKey": "aa905e57f64b9542",
+              "playerName": "J. Maddison",
+              "clubName": "Leicester City",
+              "goals": 1
+            },
+            {
+              "playerKey": "5230e25db4747720",
+              "playerName": "C. Adams",
+              "clubName": "Southampton",
+              "goals": 1
+            },
+            {
+              "playerKey": "85f929df9c7d19f8",
+              "playerName": "J. Bednarek",
+              "clubName": "Southampton",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2021-12-01T20:15:00Z",
@@ -65499,6 +67881,22 @@
           "date": "2022-02-08T19:45:00Z",
           "status": "completed",
           "teams": [
+            "West Ham United",
+            "Watford"
+          ],
+          "scorers": [
+            {
+              "playerKey": "3c58b527d421e62c",
+              "playerName": "J. Bowen",
+              "clubName": "West Ham United",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2022-02-08T19:45:00Z",
+          "status": "completed",
+          "teams": [
             "Newcastle United",
             "Everton"
           ],
@@ -65513,22 +67911,6 @@
               "playerKey": "3c33b74939e63643",
               "playerName": "R. Fraser",
               "clubName": "Newcastle United",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2022-02-08T19:45:00Z",
-          "status": "completed",
-          "teams": [
-            "West Ham United",
-            "Watford"
-          ],
-          "scorers": [
-            {
-              "playerKey": "3c58b527d421e62c",
-              "playerName": "J. Bowen",
-              "clubName": "West Ham United",
               "goals": 1
             }
           ]
@@ -65559,28 +67941,6 @@
           "date": "2022-02-09T19:45:00Z",
           "status": "completed",
           "teams": [
-            "Manchester City",
-            "Brentford"
-          ],
-          "scorers": [
-            {
-              "playerKey": "bfe84af0e848e17e",
-              "playerName": "K. De Bruyne",
-              "clubName": "Manchester City",
-              "goals": 1
-            },
-            {
-              "playerKey": "0e6573e8dea0578e",
-              "playerName": "R. Mahrez",
-              "clubName": "Manchester City",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2022-02-09T19:45:00Z",
-          "status": "completed",
-          "teams": [
             "Norwich City",
             "Crystal Palace"
           ],
@@ -65595,6 +67955,28 @@
               "playerKey": "ee0f8c778f26e2fb",
               "playerName": "T. Pukki",
               "clubName": "Norwich City",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2022-02-09T19:45:00Z",
+          "status": "completed",
+          "teams": [
+            "Manchester City",
+            "Brentford"
+          ],
+          "scorers": [
+            {
+              "playerKey": "bfe84af0e848e17e",
+              "playerName": "K. De Bruyne",
+              "clubName": "Manchester City",
+              "goals": 1
+            },
+            {
+              "playerKey": "0e6573e8dea0578e",
+              "playerName": "R. Mahrez",
+              "clubName": "Manchester City",
               "goals": 1
             }
           ]
@@ -65671,22 +68053,6 @@
           "date": "2022-02-10T19:45:00Z",
           "status": "completed",
           "teams": [
-            "Liverpool",
-            "Leicester City"
-          ],
-          "scorers": [
-            {
-              "playerKey": "a57d389282d484ef",
-              "playerName": "Diogo Jota",
-              "clubName": "Liverpool",
-              "goals": 2
-            }
-          ]
-        },
-        {
-          "date": "2022-02-10T19:45:00Z",
-          "status": "completed",
-          "teams": [
             "Wolverhampton Wanderers",
             "Arsenal"
           ],
@@ -65696,6 +68062,22 @@
               "playerName": "Gabriel Magalhães",
               "clubName": "Arsenal",
               "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2022-02-10T19:45:00Z",
+          "status": "completed",
+          "teams": [
+            "Liverpool",
+            "Leicester City"
+          ],
+          "scorers": [
+            {
+              "playerKey": "a57d389282d484ef",
+              "playerName": "Diogo Jota",
+              "clubName": "Liverpool",
+              "goals": 2
             }
           ]
         },
@@ -66737,32 +69119,26 @@
           "date": "2022-03-10T19:30:00Z",
           "status": "completed",
           "teams": [
-            "Norwich City",
-            "Chelsea"
+            "Wolverhampton Wanderers",
+            "Watford"
           ],
           "scorers": [
             {
-              "playerKey": "c00f65357e722c61",
-              "playerName": "K. Havertz",
-              "clubName": "Chelsea",
+              "playerKey": "1043d1f9c5838cc7",
+              "playerName": "Daniel Podence",
+              "clubName": "Wolverhampton Wanderers",
               "goals": 1
             },
             {
-              "playerKey": "16ee1e0eb614ed30",
-              "playerName": "M. Mount",
-              "clubName": "Chelsea",
+              "playerKey": "acecb4797e0cb1a3",
+              "playerName": "R. Jiménez",
+              "clubName": "Wolverhampton Wanderers",
               "goals": 1
             },
             {
-              "playerKey": "e2c6a5acf4ae7765",
-              "playerName": "T. Chalobah",
-              "clubName": "Chelsea",
-              "goals": 1
-            },
-            {
-              "playerKey": "ee0f8c778f26e2fb",
-              "playerName": "T. Pukki",
-              "clubName": "Norwich City",
+              "playerKey": "d9ffe8ebe3a06a63",
+              "playerName": "Rúben Neves",
+              "clubName": "Wolverhampton Wanderers",
               "goals": 1
             }
           ]
@@ -66799,26 +69175,32 @@
           "date": "2022-03-10T19:30:00Z",
           "status": "completed",
           "teams": [
-            "Wolverhampton Wanderers",
-            "Watford"
+            "Norwich City",
+            "Chelsea"
           ],
           "scorers": [
             {
-              "playerKey": "1043d1f9c5838cc7",
-              "playerName": "Daniel Podence",
-              "clubName": "Wolverhampton Wanderers",
+              "playerKey": "c00f65357e722c61",
+              "playerName": "K. Havertz",
+              "clubName": "Chelsea",
               "goals": 1
             },
             {
-              "playerKey": "acecb4797e0cb1a3",
-              "playerName": "R. Jiménez",
-              "clubName": "Wolverhampton Wanderers",
+              "playerKey": "16ee1e0eb614ed30",
+              "playerName": "M. Mount",
+              "clubName": "Chelsea",
               "goals": 1
             },
             {
-              "playerKey": "d9ffe8ebe3a06a63",
-              "playerName": "Rúben Neves",
-              "clubName": "Wolverhampton Wanderers",
+              "playerKey": "e2c6a5acf4ae7765",
+              "playerName": "T. Chalobah",
+              "clubName": "Chelsea",
+              "goals": 1
+            },
+            {
+              "playerKey": "ee0f8c778f26e2fb",
+              "playerName": "T. Pukki",
+              "clubName": "Norwich City",
               "goals": 1
             }
           ]
@@ -67921,6 +70303,28 @@
           "date": "2022-04-20T18:45:00Z",
           "status": "completed",
           "teams": [
+            "Everton",
+            "Leicester City"
+          ],
+          "scorers": [
+            {
+              "playerKey": "4e4dfd79904b2037",
+              "playerName": "Richarlison",
+              "clubName": "Everton",
+              "goals": 1
+            },
+            {
+              "playerKey": "d14889f53fe09c1b",
+              "playerName": "H. Barnes",
+              "clubName": "Leicester City",
+              "goals": 1
+            }
+          ]
+        },
+        {
+          "date": "2022-04-20T18:45:00Z",
+          "status": "completed",
+          "teams": [
             "Chelsea",
             "Arsenal"
           ],
@@ -67953,28 +70357,6 @@
               "playerKey": "058cae4f83aba244",
               "playerName": "T. Werner",
               "clubName": "Chelsea",
-              "goals": 1
-            }
-          ]
-        },
-        {
-          "date": "2022-04-20T18:45:00Z",
-          "status": "completed",
-          "teams": [
-            "Everton",
-            "Leicester City"
-          ],
-          "scorers": [
-            {
-              "playerKey": "4e4dfd79904b2037",
-              "playerName": "Richarlison",
-              "clubName": "Everton",
-              "goals": 1
-            },
-            {
-              "playerKey": "d14889f53fe09c1b",
-              "playerName": "H. Barnes",
-              "clubName": "Leicester City",
               "goals": 1
             }
           ]
