@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2027-01-01T19:00:18.027519Z",
+  "generatedAt": "2027-01-02T00:00:17.151541Z",
   "clubColors": {
     "Arsenal": "#EF0107",
     "Aston Villa": "#670E36",
@@ -371,6 +371,17 @@
           ]
         },
         {
+          "playerKey": "220a484b16ff7562",
+          "playerName": "C. Alcaraz",
+          "goals": 1,
+          "clubs": [
+            {
+              "clubName": "Everton",
+              "goals": 1
+            }
+          ]
+        },
+        {
           "playerKey": "2e2db606de256694",
           "playerName": "C. Bassey",
           "goals": 1,
@@ -483,11 +494,11 @@
         {
           "playerKey": "760d6230d84063f5",
           "playerName": "D. Calvert-Lewin",
-          "goals": 11,
+          "goals": 12,
           "clubs": [
             {
               "clubName": "Leeds United",
-              "goals": 11
+              "goals": 12
             }
           ]
         },
@@ -1781,11 +1792,11 @@
         {
           "playerKey": "bba93bfd28183bb9",
           "playerName": "N. Okafor",
-          "goals": 4,
+          "goals": 5,
           "clubs": [
             {
               "clubName": "Leeds United",
-              "goals": 4
+              "goals": 5
             }
           ]
         },
@@ -2045,11 +2056,11 @@
         {
           "playerKey": "a7112f34331ff7cf",
           "playerName": "S. Longstaff",
-          "goals": 2,
+          "goals": 3,
           "clubs": [
             {
               "clubName": "Leeds United",
-              "goals": 2
+              "goals": 3
             }
           ]
         },
@@ -6714,12 +6725,37 @@
         },
         {
           "date": "2027-01-01T20:00:00Z",
-          "status": "scheduled",
+          "status": "completed",
           "teams": [
             "Leeds United",
             "Everton"
           ],
-          "scorers": []
+          "scorers": [
+            {
+              "playerKey": "220a484b16ff7562",
+              "playerName": "C. Alcaraz",
+              "clubName": "Everton",
+              "goals": 1
+            },
+            {
+              "playerKey": "760d6230d84063f5",
+              "playerName": "D. Calvert-Lewin",
+              "clubName": "Leeds United",
+              "goals": 1
+            },
+            {
+              "playerKey": "bba93bfd28183bb9",
+              "playerName": "N. Okafor",
+              "clubName": "Leeds United",
+              "goals": 1
+            },
+            {
+              "playerKey": "a7112f34331ff7cf",
+              "playerName": "S. Longstaff",
+              "clubName": "Leeds United",
+              "goals": 1
+            }
+          ]
         },
         {
           "date": "2027-01-02T12:30:00Z",

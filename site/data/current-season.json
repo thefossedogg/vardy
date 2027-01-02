@@ -2,7 +2,7 @@
   "competition": "Premier League",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "generatedAt": "2027-01-01T19:00:18.027519Z",
+  "generatedAt": "2027-01-02T00:00:17.151541Z",
   "source": "Local monthly Premier League JSON exports",
   "benchmark": {
     "playerName": "Jamie Vardy",
@@ -12,9 +12,9 @@
   "archiveStartsAt": "2020-01-01",
   "archiveEndsAt": "2028-01-31",
   "sourceFiles": 97,
-  "completedFixtures": 2641,
+  "completedFixtures": 2642,
   "liveFixtures": 0,
-  "scheduledFixtures": 200,
+  "scheduledFixtures": 199,
   "completeSeasons": [
     2020,
     2021,
@@ -235,6 +235,114 @@
           "fixtureDate": "2027-03-03T20:00:00Z",
           "opponent": {
             "name": "Fulham"
+          },
+          "venue": "home"
+        }
+      ]
+    },
+    {
+      "playerName": "D. Calvert-Lewin",
+      "playerKey": "7a1a35a7203d0d34",
+      "clubKey": "5e9487d1f1dedeb7",
+      "clubName": "Leeds United",
+      "matches": 2,
+      "startDate": "2026-12-29T19:30:00Z",
+      "lastScoringDate": "2027-01-01T20:00:00Z",
+      "startSeason": 2026,
+      "season": 2026,
+      "isActive": true,
+      "games": [
+        {
+          "fixtureDate": "2026-12-29T19:30:00Z",
+          "opponent": {
+            "name": "Hull City"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2027-01-01T20:00:00Z",
+          "opponent": {
+            "name": "Everton"
+          },
+          "venue": "home"
+        }
+      ],
+      "nextGame": {
+        "fixtureDate": "2027-01-06T20:15:00Z",
+        "opponent": {
+          "name": "Manchester City"
+        },
+        "venue": "home"
+      },
+      "targetMatches": 12,
+      "upcomingGames": [
+        {
+          "fixtureDate": "2027-01-06T20:15:00Z",
+          "opponent": {
+            "name": "Manchester City"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2027-01-17T16:30:00Z",
+          "opponent": {
+            "name": "Tottenham Hotspur"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2027-01-25T20:00:00Z",
+          "opponent": {
+            "name": "Chelsea"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2027-01-31T14:00:00Z",
+          "opponent": {
+            "name": "Coventry City"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2027-02-05T20:00:00Z",
+          "opponent": {
+            "name": "Bournemouth"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2027-02-10T19:30:00Z",
+          "opponent": {
+            "name": "Everton"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2027-02-20T15:00:00Z",
+          "opponent": {
+            "name": "Aston Villa"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2027-02-26T20:00:00Z",
+          "opponent": {
+            "name": "Fulham"
+          },
+          "venue": "away"
+        },
+        {
+          "fixtureDate": "2027-03-03T20:00:00Z",
+          "opponent": {
+            "name": "Hull City"
+          },
+          "venue": "home"
+        },
+        {
+          "fixtureDate": "2027-03-13T15:00:00Z",
+          "opponent": {
+            "name": "Brighton & Hove Albion"
           },
           "venue": "home"
         }
@@ -4758,9 +4866,9 @@
     }
   ],
   "whatChanged": {
-    "generatedAt": "2027-01-01T19:00:18.027519Z",
-    "windowStart": "2026-12-25T19:00:18.027519Z",
-    "windowEnd": "2027-01-01T19:00:18.027519Z",
+    "generatedAt": "2027-01-02T00:00:17.151541Z",
+    "windowStart": "2026-12-26T00:00:17.151541Z",
+    "windowEnd": "2027-01-02T00:00:17.151541Z",
     "endedStreaks": [
       {
         "playerName": "E. Haaland",
@@ -5896,7 +6004,7 @@
     {
       "clubName": "Everton",
       "clubKey": "5f6166bfca6f58ed",
-      "completedFixtures": 18,
+      "completedFixtures": 19,
       "liveFixtures": 0,
       "scorers": [
         {
@@ -5914,6 +6022,12 @@
         {
           "playerName": "A. Maitland-Niles",
           "playerKey": "ce3bc1f9c925fc46",
+          "goals": 1,
+          "rank": 3
+        },
+        {
+          "playerName": "C. Alcaraz",
+          "playerKey": "7460df1d2402ca41",
           "goals": 1,
           "rank": 3
         },
@@ -6182,19 +6296,19 @@
     {
       "clubName": "Leeds United",
       "clubKey": "5e9487d1f1dedeb7",
-      "completedFixtures": 18,
+      "completedFixtures": 19,
       "liveFixtures": 0,
       "scorers": [
         {
           "playerName": "D. Calvert-Lewin",
           "playerKey": "7a1a35a7203d0d34",
-          "goals": 11,
+          "goals": 12,
           "rank": 1
         },
         {
           "playerName": "N. Okafor",
           "playerKey": "82df2faae0b60ca0",
-          "goals": 4,
+          "goals": 5,
           "rank": 2
         },
         {
@@ -6204,16 +6318,16 @@
           "rank": 3
         },
         {
+          "playerName": "S. Longstaff",
+          "playerKey": "4ca76efeb83028f2",
+          "goals": 3,
+          "rank": 3
+        },
+        {
           "playerName": "J. Justin",
           "playerKey": "9422b557da6fa1c3",
           "goals": 2,
-          "rank": 4
-        },
-        {
-          "playerName": "S. Longstaff",
-          "playerKey": "4ca76efeb83028f2",
-          "goals": 2,
-          "rank": 4
+          "rank": 5
         },
         {
           "playerName": "B. Aaronson",
@@ -6240,7 +6354,116 @@
           "rank": 6
         }
       ],
-      "activeInSeason": [],
+      "activeInSeason": [
+        {
+          "playerName": "D. Calvert-Lewin",
+          "playerKey": "7a1a35a7203d0d34",
+          "clubKey": "5e9487d1f1dedeb7",
+          "clubName": "Leeds United",
+          "matches": 2,
+          "startDate": "2026-12-29T19:30:00Z",
+          "lastScoringDate": "2027-01-01T20:00:00Z",
+          "startSeason": 2026,
+          "season": 2026,
+          "isActive": true,
+          "games": [
+            {
+              "fixtureDate": "2026-12-29T19:30:00Z",
+              "opponent": {
+                "name": "Hull City"
+              },
+              "venue": "away"
+            },
+            {
+              "fixtureDate": "2027-01-01T20:00:00Z",
+              "opponent": {
+                "name": "Everton"
+              },
+              "venue": "home"
+            }
+          ],
+          "nextGame": {
+            "fixtureDate": "2027-01-06T20:15:00Z",
+            "opponent": {
+              "name": "Manchester City"
+            },
+            "venue": "home"
+          },
+          "targetMatches": 12,
+          "upcomingGames": [
+            {
+              "fixtureDate": "2027-01-06T20:15:00Z",
+              "opponent": {
+                "name": "Manchester City"
+              },
+              "venue": "home"
+            },
+            {
+              "fixtureDate": "2027-01-17T16:30:00Z",
+              "opponent": {
+                "name": "Tottenham Hotspur"
+              },
+              "venue": "away"
+            },
+            {
+              "fixtureDate": "2027-01-25T20:00:00Z",
+              "opponent": {
+                "name": "Chelsea"
+              },
+              "venue": "home"
+            },
+            {
+              "fixtureDate": "2027-01-31T14:00:00Z",
+              "opponent": {
+                "name": "Coventry City"
+              },
+              "venue": "away"
+            },
+            {
+              "fixtureDate": "2027-02-05T20:00:00Z",
+              "opponent": {
+                "name": "Bournemouth"
+              },
+              "venue": "home"
+            },
+            {
+              "fixtureDate": "2027-02-10T19:30:00Z",
+              "opponent": {
+                "name": "Everton"
+              },
+              "venue": "away"
+            },
+            {
+              "fixtureDate": "2027-02-20T15:00:00Z",
+              "opponent": {
+                "name": "Aston Villa"
+              },
+              "venue": "home"
+            },
+            {
+              "fixtureDate": "2027-02-26T20:00:00Z",
+              "opponent": {
+                "name": "Fulham"
+              },
+              "venue": "away"
+            },
+            {
+              "fixtureDate": "2027-03-03T20:00:00Z",
+              "opponent": {
+                "name": "Hull City"
+              },
+              "venue": "home"
+            },
+            {
+              "fixtureDate": "2027-03-13T15:00:00Z",
+              "opponent": {
+                "name": "Brighton & Hove Albion"
+              },
+              "venue": "home"
+            }
+          ]
+        }
+      ],
       "slug": "leeds-united"
     },
     {
@@ -115473,7 +115696,7 @@
     {
       "season": 2026,
       "fixtureDate": "2027-01-01T20:00:00Z",
-      "status": "scheduled",
+      "status": "completed",
       "teams": [
         {
           "clubKey": "5e9487d1f1dedeb7",
@@ -115484,8 +115707,44 @@
           "name": "Everton"
         }
       ],
-      "score": null,
-      "scorers": []
+      "score": [
+        3,
+        1
+      ],
+      "scorers": [
+        {
+          "playerKey": "7460df1d2402ca41",
+          "clubKey": "5f6166bfca6f58ed",
+          "goals": 1,
+          "goalTimes": [
+            80
+          ]
+        },
+        {
+          "playerKey": "7a1a35a7203d0d34",
+          "clubKey": "5e9487d1f1dedeb7",
+          "goals": 1,
+          "goalTimes": [
+            45
+          ]
+        },
+        {
+          "playerKey": "82df2faae0b60ca0",
+          "clubKey": "5e9487d1f1dedeb7",
+          "goals": 1,
+          "goalTimes": [
+            9
+          ]
+        },
+        {
+          "playerKey": "4ca76efeb83028f2",
+          "clubKey": "5e9487d1f1dedeb7",
+          "goals": 1,
+          "goalTimes": [
+            24
+          ]
+        }
+      ]
     },
     {
       "season": 2026,
